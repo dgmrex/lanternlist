@@ -1,11 +1,35 @@
 {
-  "note": "Only dates stated on a public source page belong here. Do not guess. verified is true only after that page is checked. The update script never writes this file.",
+  "note": "Only dates stated on a convention's own site belong here. A missing day is left blank instead of guessed. verified is true only after that page was checked. The Basecon update script never writes this file.",
   "deadlines": [
     {
       "con_id": "gen-con",
       "type": "gm_submission",
       "label": "GM early event submission opens",
       "date": "2027-01-10",
+      "source_url": "https://www.gencon.com/host/eo-gm",
+      "verified": true
+    },
+    {
+      "con_id": "gen-con",
+      "type": "gm_submission_close",
+      "label": "Early event submission closes",
+      "date": "2027-02-14",
+      "source_url": "https://www.gencon.com/host/eo-gm",
+      "verified": true
+    },
+    {
+      "con_id": "gen-con",
+      "type": "gm_submission_close",
+      "label": "Event submission closes",
+      "date": "2027-03-14",
+      "source_url": "https://www.gencon.com/host/eo-gm",
+      "verified": true
+    },
+    {
+      "con_id": "gen-con",
+      "type": "other",
+      "label": "GM badge requests and GM hotel requests due",
+      "date": "2027-05-16",
       "source_url": "https://www.gencon.com/host/eo-gm",
       "verified": true
     },
@@ -20,10 +44,434 @@
     {
       "con_id": "gary-con",
       "type": "badge_registration",
-      "label": "Badge registration opened",
+      "label": "Badge sales open",
       "date": "2026-07-11",
       "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
       "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "gm_submission",
+      "label": "Event submissions open",
+      "date": "2026-07-11",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "hotel_open",
+      "label": "Offsite partner hoteling opens",
+      "date": "2026-07-11",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "hotel_open",
+      "label": "Grand Geneva and Timber Ridge hoteling opens",
+      "date": "2026-09-21",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "other",
+      "label": "Early-bird event bonus period closes",
+      "date": "2026-10-01",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "gm_submission_close",
+      "label": "Event submission ends",
+      "date": "2026-12-01",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "event_registration",
+      "label": "Diamond event ticketing opens",
+      "date": "2027-01-30",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "event_registration",
+      "label": "Platinum event ticketing opens",
+      "date": "2027-02-06",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "event_registration",
+      "label": "Gold event ticketing opens",
+      "date": "2027-02-13",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "event_registration",
+      "label": "Silver event ticketing opens",
+      "date": "2027-02-20",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    },
+    {
+      "con_id": "adepticon",
+      "type": "hotel_open",
+      "label": "Hotel blocks go live",
+      "date": "2026-06-23",
+      "source_url": "https://www.adepticon.org/adepticon-2027-key-dates/",
+      "verified": true
+    },
+    {
+      "con_id": "adepticon",
+      "type": "badge_registration",
+      "label": "Registration opens",
+      "date": null,
+      "announced": "January 2027",
+      "source_url": "https://www.adepticon.org/",
+      "verified": true
+    },
+    {
+      "con_id": "adepticon",
+      "type": "event_registration",
+      "label": "Event registration cart goes live",
+      "date": "2027-01-10",
+      "source_url": "https://www.adepticon.org/adepticon-2027-key-dates/",
+      "verified": true
+    },
+    {
+      "con_id": "adepticon",
+      "type": "event_registration_close",
+      "label": "Event registration deadline",
+      "date": "2027-03-05",
+      "source_url": "https://www.adepticon.org/adepticon-2027-key-dates/",
+      "verified": true
+    },
+    {
+      "con_id": "dundracon",
+      "type": "hotel_close",
+      "label": "Last day to book the hotel block",
+      "date": "2027-01-21",
+      "source_url": "https://www.dundracon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "dundracon",
+      "type": "other",
+      "label": "Pre-registration runs through",
+      "date": "2027-01-31",
+      "source_url": "https://www.dundracon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "total-confusion",
+      "type": "gm_submission",
+      "label": "Event submissions open",
+      "date": "2026-09-01",
+      "source_url": "https://www.totalcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "total-confusion",
+      "type": "badge_registration",
+      "label": "Badge sales open",
+      "date": "2026-11-01",
+      "source_url": "https://www.totalcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "total-confusion",
+      "type": "gm_submission_close",
+      "label": "Event submission closes",
+      "date": "2026-12-20",
+      "source_url": "https://www.totalcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "total-confusion",
+      "type": "event_registration",
+      "label": "Early bird event registration opens",
+      "date": "2027-01-02",
+      "source_url": "https://www.totalcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "total-confusion",
+      "type": "event_registration",
+      "label": "Regular event registration opens",
+      "date": "2027-01-09",
+      "source_url": "https://www.totalcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "total-confusion",
+      "type": "event_registration_close",
+      "label": "All registration closes",
+      "date": "2027-02-06",
+      "source_url": "https://www.totalcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "con-of-the-north",
+      "type": "early_bird_ends",
+      "label": "Last day for discounted pre-registration",
+      "date": "2026-12-31",
+      "source_url": "https://www.conofthenorth.org/timeline",
+      "verified": true
+    },
+    {
+      "con_id": "con-of-the-north",
+      "type": "other",
+      "label": "Pre-registration closes",
+      "date": "2027-01-16",
+      "source_url": "https://www.conofthenorth.org/timeline",
+      "verified": true
+    },
+    {
+      "con_id": "con-of-the-north",
+      "type": "gm_submission_close",
+      "label": "Deadline for event submission",
+      "date": "2027-01-16",
+      "source_url": "https://www.conofthenorth.org/timeline",
+      "verified": true
+    },
+    {
+      "con_id": "con-of-the-north",
+      "type": "hotel_close",
+      "label": "Hotel room block special rate ends",
+      "date": "2027-01-21",
+      "source_url": "https://www.conofthenorth.org/timeline",
+      "verified": true
+    },
+    {
+      "con_id": "acadecon",
+      "type": "badge_registration",
+      "label": "VIP and GM badge sales open",
+      "date": "2027-06-12",
+      "source_url": "https://acadecon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "acadecon",
+      "type": "badge_registration",
+      "label": "All other badge sales open",
+      "date": "2027-08-14",
+      "source_url": "https://acadecon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "acadecon",
+      "type": "event_registration",
+      "label": "VIP registration opens",
+      "date": "2027-10-02",
+      "source_url": "https://acadecon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "acadecon",
+      "type": "event_registration",
+      "label": "General registration opens",
+      "date": "2027-10-09",
+      "source_url": "https://acadecon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "acadecon",
+      "type": "gm_submission_close",
+      "label": "Event submission deadline",
+      "date": "2027-11-01",
+      "source_url": "https://acadecon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "grandcon",
+      "type": "gm_submission",
+      "label": "Game masters can submit events",
+      "date": "2027-04-01",
+      "source_url": "https://www.grand-con.com/",
+      "verified": true
+    },
+    {
+      "con_id": "grandcon",
+      "type": "gm_submission_close",
+      "label": "Event submission window closes",
+      "date": "2027-08-01",
+      "source_url": "https://www.grand-con.com/",
+      "verified": true
+    },
+    {
+      "con_id": "grandcon",
+      "type": "event_registration",
+      "label": "Event signups open to the public",
+      "date": null,
+      "announced": "mid-July 2027",
+      "source_url": "https://www.grand-con.com/",
+      "verified": true
+    },
+    {
+      "con_id": "marscon",
+      "type": "hotel_close",
+      "label": "Group hotel rate valid through",
+      "date": "2027-01-09",
+      "source_url": "https://www.marscon.net/",
+      "verified": true
+    },
+    {
+      "con_id": "midsouthcon",
+      "type": "early_bird_ends",
+      "label": "Three-day adult badge stays $50 through",
+      "date": "2026-11-30",
+      "source_url": "https://www.midsouthcon.org/2026/11/01/midsouthcon-42-badges-save-10-through-november-30/",
+      "verified": true
+    },
+    {
+      "con_id": "midsouthcon",
+      "type": "other",
+      "label": "Badge prices increase",
+      "date": "2026-12-01",
+      "source_url": "https://www.midsouthcon.org/2026/11/01/midsouthcon-42-badges-save-10-through-november-30/",
+      "verified": true
+    },
+    {
+      "con_id": "unpub-festival",
+      "type": "badge_registration",
+      "label": "Tickets and reserved playtesting opened",
+      "date": "2026-10-14",
+      "source_url": "https://www.unpub.org/upcoming-events/unpub-festival-2027",
+      "verified": true
+    },
+    {
+      "con_id": "unpub-festival",
+      "type": "other",
+      "label": "Pre-printed badge if you register before",
+      "date": "2027-02-28",
+      "source_url": "https://www.unpub.org/upcoming-events/unpub-festival-2027",
+      "verified": true
+    },
+    {
+      "con_id": "breakout-con",
+      "type": "hotel_close",
+      "label": "Convention hotel rate cut-off",
+      "date": "2027-02-18",
+      "source_url": "http://www.breakoutcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "cincycon",
+      "type": "gm_submission",
+      "label": "Event submission",
+      "date": "2027-02-02",
+      "source_url": "https://www.cincycon.org/",
+      "verified": true
+    },
+    {
+      "con_id": "cincycon",
+      "type": "badge_registration",
+      "label": "Pre-registration",
+      "date": "2027-02-07",
+      "source_url": "https://www.cincycon.org/",
+      "verified": true
+    },
+    {
+      "con_id": "cincycon",
+      "type": "event_registration",
+      "label": "Event ticket selection",
+      "date": "2027-02-07",
+      "source_url": "https://www.cincycon.org/",
+      "verified": true
+    },
+    {
+      "con_id": "omg-con",
+      "type": "early_bird_ends",
+      "label": "Save $15 on the 3-day 2027 badge through",
+      "date": "2026-12-31",
+      "source_url": "https://omgcon.com/",
+      "verified": true
+    },
+    {
+      "con_id": "gcx-gaming-community-expo",
+      "type": "early_bird_ends",
+      "label": "Early pricing ends",
+      "date": "2027-01-01",
+      "source_url": "https://gcxevent.com/",
+      "verified": true
+    }
+  ],
+  "badges": [
+    {
+      "con_id": "gary-con",
+      "price": 150,
+      "label": "4-day Silver badge",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/"
+    },
+    {
+      "con_id": "dundracon",
+      "price": 75,
+      "label": "Full weekend registration",
+      "source_url": "https://www.dundracon.com/"
+    },
+    {
+      "con_id": "con-of-the-north",
+      "price": 70,
+      "label": "Player badge after the January 1 price increase",
+      "source_url": "https://www.conofthenorth.org/timeline"
+    },
+    {
+      "con_id": "unpub-festival",
+      "price": 75,
+      "label": "Full show attendee",
+      "source_url": "https://www.unpub.org/upcoming-events/unpub-festival-2027"
+    },
+    {
+      "con_id": "lexicon",
+      "price": 60,
+      "label": "Weekend pre-registration",
+      "source_url": "https://lexicongaming.com/"
+    },
+    {
+      "con_id": "rivercitycon",
+      "price": 60,
+      "label": "Weekend pass",
+      "source_url": "https://rivercitycongaming.com/"
+    },
+    {
+      "con_id": "gcx-gaming-community-expo",
+      "price": 495,
+      "label": "3-day Ultimate Pass",
+      "source_url": "https://gcxevent.com/"
+    }
+  ],
+  "hotels": [
+    {
+      "con_id": "dundracon",
+      "rate": 164,
+      "label": "Marriott block rate per night",
+      "source_url": "https://www.dundracon.com/"
+    },
+    {
+      "con_id": "breakout-con",
+      "rate": 259,
+      "label": "Sheraton single or double rate, before taxes",
+      "source_url": "http://www.breakoutcon.com/"
+    },
+    {
+      "con_id": "marscon",
+      "rate": 99,
+      "label": "Holiday Inn group rate",
+      "source_url": "https://www.marscon.net/"
+    },
+    {
+      "con_id": "cheyenne-gaming-convention",
+      "rate": 99,
+      "label": "Red Lion group rate",
+      "source_url": "https://cheyennegamingconvention.com/"
     }
   ]
 }
