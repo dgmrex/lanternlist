@@ -697,6 +697,8 @@ textarea {
 }
 
 .site-footer a {
+  display: inline-block;
+  padding: 12px 0;
   color: #ffe08a;
   font-weight: 700;
   text-underline-offset: 3px;
@@ -938,7 +940,13 @@ main.section .wrap > .btn {
 .date-row { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .not-yet { margin: 0; color: var(--muted); font-weight: 700; }
 .section-label { margin-top: 28px; }
-.back { font-weight: 700; }
+.back {
+  display: inline-block;
+  padding: 12px 0;
+  color: var(--pine);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
 
 .saved-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .text-chip {
