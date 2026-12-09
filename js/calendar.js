@@ -142,6 +142,15 @@ export function buildCalendar(events) {
     if (event.description) lines.push(`DESCRIPTION:${icsEscape(event.description)}`);
     if (event.location) lines.push(`LOCATION:${icsEscape(event.location)}`);
     if (event.url) lines.push(`URL:${String(event.url).replace(/[\r\n]/g, "")}`);
+    for (const days of event.alarms || []) {
+      const count = Number(days);
+      if (!Number.isInteger(count) || count < 0) continue;
+      lines.push("BEGIN:VALARM");
+      lines.push("ACTION:DISPLAY");
+      lines.push(`DESCRIPTION:${icsEscape(`Reminder: ${event.summary}`)}`);
+      lines.push(`TRIGGER:-P${count}D`);
+      lines.push("END:VALARM");
+    }
     lines.push("END:VEVENT");
   }
   lines.push("END:VCALENDAR");
