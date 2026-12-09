@@ -1,6 +1,6 @@
 # Lanternlist
 
-Every D&D and tabletop RPG con, and every badge, hotel and sign-up deadline, in one list.
+Find tabletop RPG cons near you, what the trip costs, and the signup dates that are actually posted.
 
 Lanternlist is a static site. It reads `data/cons.json` and `data/deadlines.json` in the browser. There is no server. GitHub Pages can host it as-is.
 
@@ -60,6 +60,14 @@ That downloads `https://basecon.io/api/cons.json` and rewrites `data/cons.json` 
 `.github/workflows/update-cons.yml` runs the script once a day and commits `data/cons.json` when it changes. On GitHub, turn Actions on for the repository. Scheduled workflows run from the default branch, so this file has to be on `main`. The workflow uses the default `GITHUB_TOKEN` and needs permission to push.
 
 The script never writes deadline dates.
+
+## Cities and distance
+
+The city box suggests places from `data/cities.json`. Coordinates are from [GeoNames](https://www.geonames.org/) populated places in the United States and Canada, used under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The file keeps places of about 20,000 people or more, plus smaller towns that host a convention in this list. **Use my location** asks the browser for a position and sorts from there. Distances are straight-line miles. A radius of 50, 150, or 300 miles hides cons farther away. Anywhere keeps the distance sort and shows every con.
+
+## Party plans
+
+On a con page, **Plan with my group** puts the con, the cost inputs, and the checklist into the page's URL hash (`#party=`). There is no account and no server. Someone who opens the link sees that plan. Checking a box rewrites only the link in their browser. **Make your own plan** clears the checklist so they can share a different copy.
 
 ## Deadlines
 
