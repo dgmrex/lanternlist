@@ -1,0 +1,3655 @@
+{
+  "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
+  "source": "https://basecon.io/api/cons.json",
+  "source_generated": "2026-12-09T02:12:10.219Z",
+  "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
+  "as_of": "2026-12-09",
+  "generated": "2026-12-09T02:48:15Z",
+  "count": 141,
+  "statuses": {
+    "verified": "Dates checked against the con's official site.",
+    "listed": "Dates come from a public listing; not yet confirmed with the con.",
+    "expected": "No dates announced; `expected` says when the con usually runs.",
+    "conflict": "Dates are unconfirmed because official sources disagree. `starts` and `ends` are the dates on file, not a confirmed date."
+  },
+  "cons": [
+    {
+      "slug": "everwinter",
+      "url": "https://basecon.io/cons/everwinter",
+      "name": "Everwinter",
+      "edition": "2026",
+      "title": "Everwinter 2026",
+      "starts": "2026-12-11",
+      "ends": "2026-12-13",
+      "status": "verified",
+      "city": "Danvers",
+      "country": "US",
+      "state": "MA",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://wickeddicey.com/events/everwinter/",
+      "tickets_url": "https://wickeddicey.com/product-category/everwinter-tickets/",
+      "schedule_url": "https://wickeddicey.com/events/everwinter/",
+      "hotel_url": "https://wickeddicey.com/hotel-room-blocks/",
+      "run_a_game_url": "https://wickeddicey.com/contact/",
+      "source": "Wicked Dicey official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "ttrpg-pickup-con",
+      "url": "https://basecon.io/cons/ttrpg-pickup-con",
+      "name": "TTRPG Pickup Con",
+      "edition": "72",
+      "title": "TTRPG Pickup Con 72",
+      "starts": "2026-12-18",
+      "ends": "2026-12-20",
+      "status": "verified",
+      "online": "only",
+      "country": "ONLINE",
+      "region": "Online",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.indecisionist.com/ttrpg-pickup-con",
+      "tickets_url": "https://www.indecisionist.com/ttrpg-pickup-con-game-runner-sign-up",
+      "schedule_url": "https://www.indecisionist.com/ttrpg-pickup-con-schedule",
+      "source": "Con's own site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "norikon",
+      "url": "https://basecon.io/cons/norikon",
+      "name": "NoriKon",
+      "edition": "2026",
+      "title": "NoriKon 2026",
+      "starts": "2026-12-19",
+      "ends": "2026-12-20",
+      "status": "verified",
+      "city": "Bloomington",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "anime",
+        "cosplay",
+        "video",
+        "rpg",
+        "card"
+      ],
+      "official_site": "https://norikon.org/",
+      "tickets_url": "https://norikon.org/registration",
+      "source": "Official site",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "slug": "winter-wggcon",
+      "url": "https://basecon.io/cons/winter-wggcon",
+      "name": "Winter WGGCon",
+      "edition": "2027",
+      "title": "Winter WGGCon 2027",
+      "starts": "2027-01-09",
+      "ends": "2027-01-10",
+      "status": "verified",
+      "city": "Mount Kisco",
+      "country": "US",
+      "state": "NY",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.westchestergaming.org/wggcon/",
+      "source": "WGGCon official page",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "philadelphia-area-gaming-expo",
+      "url": "https://basecon.io/cons/philadelphia-area-gaming-expo",
+      "name": "Philadelphia Area Gaming Expo",
+      "edition": "2027",
+      "title": "Philadelphia Area Gaming Expo 2027",
+      "starts": "2027-01-14",
+      "ends": "2027-01-17",
+      "status": "verified",
+      "city": "Oaks",
+      "country": "US",
+      "state": "PA",
+      "region": "Northeast",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.phillygamingexpo.com/",
+      "tickets_url": "https://www.phillygamingexpo.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "adamcon",
+      "url": "https://basecon.io/cons/adamcon",
+      "name": "AdamCon",
+      "edition": "2027",
+      "title": "AdamCon 2027",
+      "starts": "2027-01-15",
+      "ends": "2027-01-18",
+      "status": "verified",
+      "city": "Cincinnati",
+      "country": "US",
+      "state": "OH",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://www.theadamcon.com/",
+      "tickets_url": "https://register.cardboardconnect.com/adamcon/2027/main-registration-page",
+      "source": "Official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "hexacon",
+      "url": "https://basecon.io/cons/hexacon",
+      "name": "HexaCon",
+      "edition": "2027",
+      "title": "HexaCon 2027",
+      "starts": "2027-01-15",
+      "ends": "2027-01-18",
+      "status": "verified",
+      "city": "Aurora",
+      "country": "US",
+      "state": "CO",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.hexacondenver.org/",
+      "tickets_url": "https://register.cardboardevents.com/hexacon/2027/registration",
+      "schedule_url": "https://www.hexacondenver.org/programming/",
+      "hotel_url": "https://www.hexacondenver.org/registration/hotel/",
+      "source": "HexaCon official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "marscon",
+      "url": "https://basecon.io/cons/marscon",
+      "name": "MarsCon",
+      "edition": "2027",
+      "title": "MarsCon 2027",
+      "starts": "2027-01-15",
+      "ends": "2027-01-17",
+      "status": "verified",
+      "city": "Virginia Beach",
+      "country": "US",
+      "state": "VA",
+      "region": "South",
+      "games_included": [
+        "scifi",
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://www.marscon.net/",
+      "tickets_url": "https://www.marscon.net/wp/pre-reg/",
+      "schedule_url": "https://www.marscon.net/wp/?page_id=9377",
+      "hotel_url": "https://www.marscon.net/wp/hotel-info/",
+      "run_a_game_url": "https://www.marscon.net/wp/gaming/game-master-sign-up-form/",
+      "source": "MarsCon official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "scarab-gaming-convention",
+      "url": "https://basecon.io/cons/scarab-gaming-convention",
+      "name": "SCARAB Gaming Convention",
+      "edition": "2027",
+      "title": "SCARAB Gaming Convention 2027",
+      "starts": "2027-01-15",
+      "ends": "2027-01-18",
+      "status": "listed",
+      "city": "Columbia",
+      "country": "US",
+      "state": "SC",
+      "region": "South",
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://scarabcon.com/",
+      "source": "UpcomingCons gaming list",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "vermincon",
+      "url": "https://basecon.io/cons/vermincon",
+      "name": "VerminCon",
+      "edition": "2027",
+      "title": "VerminCon 2027",
+      "starts": "2027-01-22",
+      "ends": "2027-01-24",
+      "status": "verified",
+      "city": "Vermillion",
+      "country": "US",
+      "state": "SD",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board"
+      ],
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://vermincon.wordpress.com/",
+      "tickets_url": "https://vermincon.wordpress.com/register-an-event/",
+      "schedule_url": "https://vermincon.wordpress.com/events-schedulecon-hours/",
+      "hotel_url": "https://vermincon.wordpress.com/hotelinfo/",
+      "run_a_game_url": "https://vermincon.wordpress.com/submitted-events/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "castle-con",
+      "url": "https://basecon.io/cons/castle-con",
+      "name": "Castle Con",
+      "edition": "2027",
+      "title": "Castle Con 2027",
+      "starts": "2027-01-29",
+      "ends": "2027-01-31",
+      "status": "verified",
+      "city": "Rochester",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://mygamehaven.com/c/castle-con-2027",
+      "tickets_url": "https://mygamehaven.com/c/castle-con-2027#store",
+      "schedule_url": "https://mygamehaven.com/c/castle-con-2027/schedule",
+      "source": "Twin Cities Geek 2026 Minnesota guide",
+      "last_checked": "2026-11-16"
+    },
+    {
+      "slug": "game-itoba",
+      "url": "https://basecon.io/cons/game-itoba",
+      "name": "Game-iToba",
+      "edition": "2027",
+      "title": "Game-iToba 2027",
+      "starts": "2027-01-29",
+      "ends": "2027-01-31",
+      "status": "verified",
+      "city": "Winnipeg",
+      "country": "CA",
+      "state": "MB",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://game-itoba.ca/",
+      "tickets_url": "https://reg.game-itoba.ca/",
+      "run_a_game_url": "https://game-itoba.ca/gm-information/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "rivercitycon",
+      "url": "https://basecon.io/cons/rivercitycon",
+      "name": "RiverCityCon",
+      "edition": "2027",
+      "title": "RiverCityCon 2027",
+      "starts": "2027-01-29",
+      "ends": "2027-01-31",
+      "status": "verified",
+      "city": "Louisville",
+      "country": "US",
+      "state": "KY",
+      "region": "South",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://rivercitycongaming.com/",
+      "tickets_url": "https://rivercitycongaming.com/index.php?page=badges",
+      "schedule_url": "https://rivercitycongaming.com/index.php?page=events",
+      "source": "Con's own site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "winter-war",
+      "url": "https://basecon.io/cons/winter-war",
+      "name": "Winter War",
+      "edition": "2027",
+      "title": "Winter War 2027",
+      "starts": "2027-01-29",
+      "ends": "2027-01-31",
+      "status": "verified",
+      "city": "Champaign",
+      "country": "US",
+      "state": "IL",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.winterwar.org/",
+      "tickets_url": "https://www.winterwar.org/registration",
+      "schedule_url": "https://www.winterwar.org/events",
+      "run_a_game_url": "https://www.winterwar.org/event",
+      "source": "Winter War official site",
+      "last_checked": "2026-11-16"
+    },
+    {
+      "slug": "winter-fantasy",
+      "url": "https://basecon.io/cons/winter-fantasy",
+      "name": "Winter Fantasy",
+      "edition": "50",
+      "title": "Winter Fantasy 50",
+      "starts": "2027-02-04",
+      "ends": "2027-02-08",
+      "status": "verified",
+      "city": "Fort Wayne",
+      "country": "US",
+      "state": "IN",
+      "region": "Midwest",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.baldmangames.com/",
+      "tickets_url": "https://www.baldmangames.com/registration/",
+      "schedule_url": "https://www.baldmangames.com/events-wf/",
+      "hotel_url": "https://www.baldmangames.com/hotel-block/",
+      "source": "Baldman Games Attend page",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "2d-con-unplugged",
+      "url": "https://basecon.io/cons/2d-con-unplugged",
+      "name": "2D Con Unplugged",
+      "edition": "2027",
+      "title": "2D Con Unplugged 2027",
+      "starts": "2027-02-05",
+      "ends": "2027-02-07",
+      "status": "verified",
+      "city": "Bloomington",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games": [
+        "board",
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "board",
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.2dcon.net/unplugged/",
+      "tickets_url": "https://www.2dcon.net/unplugged/",
+      "source": "Official site",
+      "last_checked": "2026-11-18"
+    },
+    {
+      "slug": "board-in-portage",
+      "url": "https://basecon.io/cons/board-in-portage",
+      "name": "Board in Portage",
+      "edition": "2027",
+      "title": "Board in Portage 2027",
+      "starts": "2027-02-05",
+      "ends": "2027-02-06",
+      "status": "verified",
+      "city": "Kent",
+      "country": "US",
+      "state": "OH",
+      "region": "Midwest",
+      "games": [
+        "board",
+        "rpg"
+      ],
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://www.boardandbevy.com/about-3",
+      "tickets_url": "https://www.boardandbevy.com/product-page/board-in-portage-friday-ticket",
+      "schedule_url": "https://www.boardandbevy.com/event",
+      "source": "Board & Bevy / Board in Portage page",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "orccon-strategicon",
+      "url": "https://basecon.io/cons/orccon-strategicon",
+      "name": "OrcCon (Strategicon)",
+      "edition": "2027",
+      "title": "OrcCon (Strategicon) 2027",
+      "starts": "2027-02-05",
+      "ends": "2027-02-08",
+      "status": "verified",
+      "city": "Los Angeles",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://www.strategicon.net/",
+      "tickets_url": "https://www.strategicon.net/?register",
+      "schedule_url": "https://www.strategicon.net/?events",
+      "hotel_url": "https://www.strategicon.net/?hotel",
+      "run_a_game_url": "https://www.strategicon.net/?events_needing_gm",
+      "source": "Strategicon official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "flintcon",
+      "url": "https://basecon.io/cons/flintcon",
+      "name": "FlintCon",
+      "edition": "2027",
+      "title": "FlintCon 2027",
+      "starts": "2027-02-06",
+      "ends": "2027-02-06",
+      "status": "verified",
+      "city": "Flint",
+      "country": "US",
+      "state": "MI",
+      "region": "Midwest",
+      "games": [
+        "minis",
+        "rpg"
+      ],
+      "games_included": [
+        "minis",
+        "rpg"
+      ],
+      "official_site": "https://sites.google.com/site/flintgameconvention",
+      "source": "Official site",
+      "last_checked": "2026-12-01"
+    },
+    {
+      "slug": "con-of-the-north",
+      "url": "https://basecon.io/cons/con-of-the-north",
+      "name": "Con of the North",
+      "edition": "2027",
+      "title": "Con of the North 2027",
+      "starts": "2027-02-12",
+      "ends": "2027-02-14",
+      "status": "verified",
+      "city": "Bloomington",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.conofthenorth.org/",
+      "hotel_url": "https://www.conofthenorth.org/hotel",
+      "run_a_game_url": "https://www.conofthenorth.org/submission-1",
+      "source": "cantonfair.net listing",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "dundracon",
+      "url": "https://basecon.io/cons/dundracon",
+      "name": "DunDraCon",
+      "edition": "2027",
+      "title": "DunDraCon 2027",
+      "starts": "2027-02-12",
+      "ends": "2027-02-15",
+      "status": "listed",
+      "city": "Santa Clara",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board"
+      ],
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.dundracon.com/",
+      "tickets_url": "https://www.dundracon.com/Registration.php",
+      "schedule_url": "https://www.dundracon.com/Events.php",
+      "hotel_url": "https://www.dundracon.com/Hotel.php",
+      "run_a_game_url": "https://www.dundracon.com/Submit.php",
+      "source": "UpcomingCons gaming list",
+      "last_checked": "2026-11-17"
+    },
+    {
+      "slug": "polar-vortex-game-convention",
+      "url": "https://basecon.io/cons/polar-vortex-game-convention",
+      "name": "Polar Vortex Game Convention",
+      "edition": "2027",
+      "title": "Polar Vortex Game Convention 2027",
+      "starts": "2027-02-12",
+      "ends": "2027-02-14",
+      "status": "verified",
+      "city": "Lisle",
+      "country": "US",
+      "state": "IL",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis",
+        "cosplay"
+      ],
+      "official_site": "https://polarvortex.games/",
+      "tickets_url": "https://polarvortex.games/",
+      "hotel_url": "https://polarvortex.games/attend/hotel-information/",
+      "run_a_game_url": "https://polarvortex.games/attend/host-an-event/",
+      "source": "Steve Jackson Games con calendar",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "genghis-con",
+      "url": "https://basecon.io/cons/genghis-con",
+      "name": "Genghis Con",
+      "edition": "2027",
+      "title": "Genghis Con 2027",
+      "starts": "2027-02-17",
+      "ends": "2027-02-21",
+      "status": "verified",
+      "city": "Aurora",
+      "country": "US",
+      "state": "CO",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://gamergirlgames.com/",
+      "hotel_url": "https://www.hyatt.com/events/en-US/group-booking/DENHY/G-GCO2",
+      "source": "Gamer Girl Games official site",
+      "last_checked": "2026-11-28"
+    },
+    {
+      "slug": "gameschoolcon",
+      "url": "https://basecon.io/cons/gameschoolcon",
+      "name": "GameSchoolCon",
+      "edition": "2027",
+      "title": "GameSchoolCon 2027",
+      "starts": "2027-02-18",
+      "ends": "2027-02-21",
+      "status": "verified",
+      "city": "Irvine",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://www.gameschoolcon.com/",
+      "tickets_url": "https://www.gameschoolcon.com/register",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "total-confusion",
+      "url": "https://basecon.io/cons/total-confusion",
+      "name": "Total Confusion",
+      "edition": "2027",
+      "title": "Total Confusion 2027",
+      "starts": "2027-02-18",
+      "ends": "2027-02-21",
+      "status": "verified",
+      "city": "Marlborough",
+      "country": "US",
+      "state": "MA",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.totalcon.com/",
+      "tickets_url": "https://www.totalcon.com/attend.php",
+      "schedule_url": "https://www.totalcon.com/eventList.php",
+      "hotel_url": "https://www.totalcon.com/attend.php",
+      "run_a_game_url": "https://www.totalcon.com/be-a-gm.php",
+      "source": "RPGGeek Game Conventions wiki (older listings)",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "fire-and-ice-convention",
+      "url": "https://basecon.io/cons/fire-and-ice-convention",
+      "name": "Fire & Ice Convention",
+      "edition": "2027",
+      "title": "Fire & Ice Convention 2027",
+      "starts": "2027-02-19",
+      "ends": "2027-02-21",
+      "status": "verified",
+      "city": "Manitowoc",
+      "country": "US",
+      "state": "WI",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://fire-and-ice.org/",
+      "schedule_url": "https://fire-and-ice.org/events-2022/",
+      "hotel_url": "https://fire-and-ice.org/about/hotels/",
+      "run_a_game_url": "https://fire-and-ice.org/events-2022/do-you-want-to-be-a-game-master/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "washington-state-gaming-expo",
+      "url": "https://basecon.io/cons/washington-state-gaming-expo",
+      "name": "Washington State Gaming Expo",
+      "edition": "2027",
+      "title": "Washington State Gaming Expo 2027",
+      "starts": "2027-02-19",
+      "ends": "2027-02-21",
+      "status": "verified",
+      "city": "Puyallup",
+      "country": "US",
+      "state": "WA",
+      "region": "West",
+      "games_included": [
+        "video",
+        "rpg",
+        "board",
+        "card",
+        "cosplay"
+      ],
+      "official_site": "https://www.wagamingexpo.com/",
+      "hotel_url": "https://www.wagamingexpo.com/accessibility/",
+      "source": "Washington State Gaming Expo official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "strdexcon",
+      "url": "https://basecon.io/cons/strdexcon",
+      "name": "StrDexCon",
+      "edition": "2027",
+      "title": "StrDexCon 2027",
+      "starts": "2027-02-20",
+      "ends": "2027-02-20",
+      "status": "verified",
+      "city": "Victoria",
+      "country": "CA",
+      "state": "BC",
+      "region": "Canada",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.strdexcon.ca/",
+      "tickets_url": "https://www.strdexcon.ca/tickets/",
+      "source": "StrDexCon official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "bottoscon-winter-2027",
+      "url": "https://basecon.io/cons/bottoscon-winter-2027",
+      "name": "BottosCon Winter 2027",
+      "edition": "2027",
+      "title": "BottosCon Winter 2027",
+      "starts": "2027-02-26",
+      "ends": "2027-02-28",
+      "status": "verified",
+      "city": "Coquitlam",
+      "country": "CA",
+      "state": "BC",
+      "region": "Canada",
+      "games": [
+        "minis",
+        "board",
+        "rpg"
+      ],
+      "games_included": [
+        "minis",
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://www.bottoscon.ca/home/bottoscon-winter-2027",
+      "tickets_url": "https://www.bottoscon.ca/Registration",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "cincycon",
+      "url": "https://basecon.io/cons/cincycon",
+      "name": "CincyCon",
+      "edition": "2027",
+      "title": "CincyCon 2027",
+      "starts": "2027-02-26",
+      "ends": "2027-02-28",
+      "status": "verified",
+      "city": "Hamilton",
+      "country": "US",
+      "state": "OH",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.cincycon.org/",
+      "tickets_url": "https://www.cincycon.org/onsite-badge-info",
+      "hotel_url": "https://www.cincycon.org/lodging",
+      "source": "CincyCon official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "gamicon",
+      "url": "https://basecon.io/cons/gamicon",
+      "name": "Gamicon",
+      "edition": "2027",
+      "title": "Gamicon 2027",
+      "starts": "2027-02-26",
+      "ends": "2027-02-28",
+      "status": "verified",
+      "city": "Coralville",
+      "country": "US",
+      "state": "IA",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://mindbridge.org/event/gamicon-krypton/",
+      "tickets_url": "https://mindbridge.org/by-laws/membership/",
+      "schedule_url": "https://mindbridge.org/events/",
+      "source": "Wikipedia, List of gaming conventions",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "orakcon",
+      "url": "https://basecon.io/cons/orakcon",
+      "name": "OrakCon",
+      "edition": "2027",
+      "title": "OrakCon 2027",
+      "starts": "2027-02-27",
+      "ends": "2027-02-27",
+      "status": "verified",
+      "city": "Michigan City",
+      "country": "US",
+      "state": "IN",
+      "region": "Midwest",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://orakshrine.org/index.php/events/orak-con",
+      "schedule_url": "https://orakshrine.org/index.php/events/orak-con",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "midwest-gamefest",
+      "url": "https://basecon.io/cons/midwest-gamefest",
+      "name": "Midwest GameFest",
+      "edition": "2027",
+      "title": "Midwest GameFest 2027",
+      "starts": "2027-03-04",
+      "ends": "2027-03-07",
+      "status": "verified",
+      "city": "Kansas City",
+      "country": "US",
+      "state": "KS",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.midwestgamefest.org/",
+      "tickets_url": "https://www.midwestgamefest.org/kansascity/badges",
+      "schedule_url": "https://www.midwestgamefest.org/kansascity/events",
+      "hotel_url": "https://www.midwestgamefest.org/news/1629-2026-hotel-room-block-closing-soon",
+      "run_a_game_url": "https://www.midwestgamefest.org/news/1636-2027-event-submission-now-open",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "princecon",
+      "url": "https://basecon.io/cons/princecon",
+      "name": "PrinceCon",
+      "edition": "50",
+      "title": "PrinceCon 50",
+      "starts": "2027-03-05",
+      "ends": "2027-03-07",
+      "status": "verified",
+      "city": "Princeton",
+      "country": "US",
+      "state": "NJ",
+      "region": "Northeast",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.princecon.org/",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "saltcon-spring",
+      "url": "https://basecon.io/cons/saltcon-spring",
+      "name": "SaltCON Spring",
+      "edition": "2027",
+      "title": "SaltCON Spring 2027",
+      "starts": "2027-03-11",
+      "ends": "2027-03-14",
+      "status": "verified",
+      "city": "Layton",
+      "country": "US",
+      "state": "UT",
+      "region": "West",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.saltcon.com/",
+      "tickets_url": "https://saltcon.com/spring",
+      "schedule_url": "https://saltcon.com/",
+      "hotel_url": "https://saltcon.com/dates-and-venue/",
+      "source": "SaltCON official site",
+      "last_checked": "2026-11-28"
+    },
+    {
+      "slug": "constellation",
+      "url": "https://basecon.io/cons/constellation",
+      "name": "ConStellation",
+      "edition": "16",
+      "title": "ConStellation 16",
+      "starts": "2027-03-12",
+      "ends": "2027-03-14",
+      "status": "verified",
+      "city": "Lincoln",
+      "country": "US",
+      "state": "NE",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "cosplay",
+        "video"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "cosplay",
+        "video"
+      ],
+      "official_site": "https://constellationne.net/constellation2027",
+      "schedule_url": "https://constellationne.net/constellation2027/programming",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "dice-diversions",
+      "url": "https://basecon.io/cons/dice-diversions",
+      "name": "Dice + Diversions",
+      "edition": "2027",
+      "title": "Dice + Diversions 2027",
+      "starts": "2027-03-12",
+      "ends": "2027-03-14",
+      "status": "verified",
+      "city": "Atlanta",
+      "country": "US",
+      "state": "GA",
+      "region": "South",
+      "games": [
+        "board",
+        "rpg",
+        "minis",
+        "card"
+      ],
+      "games_included": [
+        "board",
+        "rpg",
+        "minis",
+        "card"
+      ],
+      "official_site": "https://diceanddiversions.com/",
+      "tickets_url": "https://diceanddiversions.com/registration/",
+      "source": "Official site",
+      "last_checked": "2026-11-28"
+    },
+    {
+      "slug": "breakout-con",
+      "url": "https://basecon.io/cons/breakout-con",
+      "name": "Breakout Con",
+      "edition": "2027",
+      "title": "Breakout Con 2027",
+      "starts": "2027-03-18",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Toronto",
+      "country": "CA",
+      "state": "ON",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "http://www.breakoutcon.com/",
+      "tickets_url": "https://www.breakoutcon.com/shop",
+      "hotel_url": "https://www.breakoutcon.com/hotel-and-travel",
+      "source": "Con's own site",
+      "last_checked": "2026-11-16"
+    },
+    {
+      "slug": "gamestorm",
+      "url": "https://basecon.io/cons/gamestorm",
+      "name": "GameStorm",
+      "edition": "2027",
+      "title": "GameStorm 2027",
+      "starts": "2027-03-18",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Portland area",
+      "country": "US",
+      "state": "OR",
+      "region": "West",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://sites.google.com/osfci.org/gamestorm/home",
+      "source": "Wikipedia, List of gaming conventions",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "gary-con",
+      "url": "https://basecon.io/cons/gary-con",
+      "name": "Gary Con",
+      "edition": "XIX",
+      "title": "Gary Con XIX",
+      "starts": "2027-03-18",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Lake Geneva",
+      "country": "US",
+      "state": "WI",
+      "region": "Midwest",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.garycon.com/",
+      "tickets_url": "https://www.garycon.com/xix-badge-registration-copy/",
+      "schedule_url": "https://garycon.com/xix-events/",
+      "hotel_url": "https://www.garycon.com/hotels/",
+      "run_a_game_url": "https://www.garycon.com/xix-game-masters/",
+      "source": "Gary Con official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "tokencon",
+      "url": "https://basecon.io/cons/tokencon",
+      "name": "TokenCon",
+      "edition": "2027",
+      "title": "TokenCon 2027",
+      "starts": "2027-03-18",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Oklahoma City",
+      "country": "US",
+      "state": "OK",
+      "region": "South",
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://www.tokencon.net/",
+      "source": "TokenCon official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "unpub-festival",
+      "url": "https://basecon.io/cons/unpub-festival",
+      "name": "Unpub Festival",
+      "edition": "2027",
+      "title": "Unpub Festival 2027",
+      "starts": "2027-03-18",
+      "ends": "2027-03-22",
+      "status": "verified",
+      "city": "Baltimore",
+      "country": "US",
+      "state": "MD",
+      "region": "South",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.unpub.org/upcoming-events/unpub-festival-2027",
+      "schedule_url": "https://www.unpub.org/events",
+      "hotel_url": "https://www.lordbaltimorehotel.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "alamo-city-game-convention",
+      "url": "https://basecon.io/cons/alamo-city-game-convention",
+      "name": "Alamo City Game Convention",
+      "edition": "2027",
+      "title": "Alamo City Game Convention 2027",
+      "starts": "2027-03-19",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "San Antonio",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games": [
+        "rpg",
+        "minis",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "minis",
+        "card"
+      ],
+      "official_site": "https://www.ac-gamecon.com/",
+      "tickets_url": "https://www.eventeny.com/company/?c=383154",
+      "source": "Official site",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "slug": "midsouthcon",
+      "url": "https://basecon.io/cons/midsouthcon",
+      "name": "MidSouthCon",
+      "edition": "42",
+      "title": "MidSouthCon 42",
+      "starts": "2027-03-19",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Olive Branch",
+      "country": "US",
+      "state": "MS",
+      "region": "South",
+      "games": [
+        "scifi",
+        "rpg",
+        "board",
+        "cosplay"
+      ],
+      "games_included": [
+        "scifi",
+        "rpg",
+        "board",
+        "cosplay"
+      ],
+      "official_site": "https://www.midsouthcon.org/",
+      "tickets_url": "https://www.midsouthcon.org/registration/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "nighthawks-game-con",
+      "url": "https://basecon.io/cons/nighthawks-game-con",
+      "name": "Nighthawks Game Con",
+      "edition": "2027",
+      "title": "Nighthawks Game Con 2027",
+      "starts": "2027-03-19",
+      "ends": "2027-03-20",
+      "status": "verified",
+      "city": "Dahlonega",
+      "country": "US",
+      "state": "GA",
+      "region": "South",
+      "games": [
+        "board",
+        "card",
+        "rpg",
+        "minis"
+      ],
+      "games_included": [
+        "board",
+        "card",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://ung.edu/student-engagement-leadership/nighthawks-gaming-convention.php",
+      "source": "Official site",
+      "last_checked": "2026-12-05"
+    },
+    {
+      "slug": "oklahoma-gaming-con",
+      "url": "https://basecon.io/cons/oklahoma-gaming-con",
+      "name": "Oklahoma Gaming Con",
+      "edition": "2027",
+      "title": "Oklahoma Gaming Con 2027",
+      "starts": "2027-03-19",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Tulsa",
+      "country": "US",
+      "state": "OK",
+      "region": "South",
+      "games": [
+        "rpg",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.oklahomagamingcon.com/",
+      "source": "Oklahoma Gaming Con official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "simcon",
+      "url": "https://basecon.io/cons/simcon",
+      "name": "SIMCON",
+      "edition": "2027",
+      "title": "SIMCON 2027",
+      "starts": "2027-03-19",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Rochester",
+      "country": "US",
+      "state": "NY",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://sa.rochester.edu/simcon/",
+      "source": "SIMCON official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "terminal-city-tabletop-convention",
+      "url": "https://basecon.io/cons/terminal-city-tabletop-convention",
+      "name": "Terminal City Tabletop Convention",
+      "edition": "2027",
+      "title": "Terminal City Tabletop Convention 2027",
+      "starts": "2027-03-19",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Vancouver",
+      "country": "CA",
+      "state": "BC",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://terminalcitycon.ca/",
+      "tickets_url": "https://terminalcitycon.ca/tickets/",
+      "schedule_url": "https://terminalcitycon.ca/schedule/",
+      "hotel_url": "https://terminalcitycon.ca/hotel-discount/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "long-island-tabletop-gaming-expo",
+      "url": "https://basecon.io/cons/long-island-tabletop-gaming-expo",
+      "name": "Long Island Tabletop Gaming Expo",
+      "edition": "2027",
+      "title": "Long Island Tabletop Gaming Expo 2027",
+      "starts": "2027-04-02",
+      "ends": "2027-04-04",
+      "status": "verified",
+      "city": "Garden City",
+      "country": "US",
+      "state": "NY",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.litabletop.com/",
+      "hotel_url": "https://app.marriott.com/resview2?id=1792523088578&key=GRP&app=resvlink",
+      "source": "Long Island Tabletop Gaming Expo official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "adepticon",
+      "url": "https://basecon.io/cons/adepticon",
+      "name": "AdeptiCon",
+      "edition": "2027",
+      "title": "AdeptiCon 2027",
+      "starts": "2027-04-07",
+      "ends": "2027-04-11",
+      "status": "verified",
+      "city": "Milwaukee",
+      "country": "US",
+      "state": "WI",
+      "region": "Midwest",
+      "games_included": [
+        "minis",
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.adepticon.org/",
+      "tickets_url": "https://www.adepticon.org/category/registration/",
+      "schedule_url": "https://www.adepticon.org/",
+      "hotel_url": "https://www.adepticon.org/category/hotel/",
+      "source": "AdeptiCon official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "d20-cruise",
+      "url": "https://basecon.io/cons/d20-cruise",
+      "name": "D20 Cruise",
+      "edition": "2027",
+      "title": "D20 Cruise 2027",
+      "starts": "2027-04-09",
+      "ends": "2027-04-15",
+      "status": "verified",
+      "city": "Departs Los Angeles",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.d20cruise.com/",
+      "source": "UpcomingCons gaming list",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "eicc-gaming-convention",
+      "url": "https://basecon.io/cons/eicc-gaming-convention",
+      "name": "EICC Gaming Convention",
+      "edition": "2027",
+      "title": "EICC Gaming Convention 2027",
+      "starts": "2027-04-09",
+      "ends": "2027-04-10",
+      "status": "verified",
+      "city": "Davenport",
+      "country": "US",
+      "state": "IA",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board"
+      ],
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://eicc.edu/eicc-for/current-students/gaming-convention.aspx",
+      "tickets_url": "https://eicc.edu/admission-aid/applying-enrolling/process/default.aspx",
+      "schedule_url": "https://eicc.edu/classes-programs/schedule/default.aspx",
+      "source": "Official site (Eastern Iowa Community Colleges)",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "here-for-games-conline",
+      "url": "https://basecon.io/cons/here-for-games-conline",
+      "name": "Here for Games CONline",
+      "edition": "2027",
+      "title": "Here for Games CONline 2027",
+      "starts": "2027-04-09",
+      "ends": "2027-04-11",
+      "status": "verified",
+      "online": "only",
+      "country": "ONLINE",
+      "region": "Online",
+      "games": [
+        "rpg",
+        "board"
+      ],
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://herefor.games/con/conline/",
+      "run_a_game_url": "https://herefor.games/con/volunteers-and-rpg-gms/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "mankato-con",
+      "url": "https://basecon.io/cons/mankato-con",
+      "name": "Mankato Con",
+      "edition": "2027",
+      "title": "Mankato Con 2027",
+      "starts": "2027-04-09",
+      "ends": "2027-04-11",
+      "status": "verified",
+      "city": "Mankato",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://www.mankatocon.com/",
+      "hotel_url": "https://www.mankatocon.com/hotels-travel",
+      "run_a_game_url": "https://www.mankatocon.com/mankato-con-gm-policies",
+      "source": "Twin Cities Geek 2026 Minnesota guide",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "gtg-con-2027",
+      "url": "https://basecon.io/cons/gtg-con-2027",
+      "name": "GTG CON",
+      "edition": "Spring 2027",
+      "title": "GTG CON Spring 2027",
+      "starts": "2027-04-10",
+      "ends": "2027-04-10",
+      "status": "verified",
+      "city": "Georgetown",
+      "country": "US",
+      "state": "IN",
+      "region": "Midwest",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.goodtabletopgaming.com/gtgcon",
+      "source": "Official site",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "slug": "icon-2027",
+      "url": "https://basecon.io/cons/icon-2027",
+      "name": "iCON",
+      "edition": "April 2027",
+      "title": "iCON April 2027",
+      "starts": "2027-04-15",
+      "ends": "2027-04-17",
+      "status": "verified",
+      "city": "Idaho Falls",
+      "country": "US",
+      "state": "ID",
+      "region": "West",
+      "games": [
+        "board",
+        "rpg"
+      ],
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://icongaming.us/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "huntsville-comic-and-pop-culture-expo",
+      "url": "https://basecon.io/cons/huntsville-comic-and-pop-culture-expo",
+      "name": "Huntsville Comic & Pop Culture Expo",
+      "edition": "2027",
+      "title": "Huntsville Comic & Pop Culture Expo 2027",
+      "starts": "2027-04-16",
+      "ends": "2027-04-18",
+      "status": "verified",
+      "city": "Huntsville",
+      "country": "US",
+      "state": "AL",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.hsvexpo.com/",
+      "hotel_url": "https://www.hsvexpo.com/wheretostay",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "marmalade-dog",
+      "url": "https://basecon.io/cons/marmalade-dog",
+      "name": "Marmalade Dog",
+      "edition": "2027",
+      "title": "Marmalade Dog 2027",
+      "starts": "2027-04-16",
+      "ends": "2027-04-18",
+      "status": "verified",
+      "city": "Kalamazoo",
+      "country": "US",
+      "state": "MI",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.marmaladedog.org/",
+      "source": "Wikipedia, List of gaming conventions",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "carlito-con",
+      "url": "https://basecon.io/cons/carlito-con",
+      "name": "Carlito Con",
+      "edition": "2027",
+      "title": "Carlito Con 2027",
+      "starts": "2027-04-17",
+      "ends": "2027-04-18",
+      "status": "verified",
+      "city": "Thunder Bay",
+      "country": "CA",
+      "state": "ON",
+      "region": "Canada",
+      "games": [
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.carlitocon.ca/",
+      "source": "Carlito Con official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "the-wardome",
+      "url": "https://basecon.io/cons/the-wardome",
+      "name": "The Wardome",
+      "edition": "2027",
+      "title": "The Wardome 2027",
+      "starts": "2027-04-22",
+      "ends": "2027-04-24",
+      "status": "verified",
+      "city": "New Caney",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games_included": [
+        "minis",
+        "rpg"
+      ],
+      "official_site": "https://www.thewardome.com/",
+      "schedule_url": "https://www.thewardome.com/event-list",
+      "hotel_url": "https://www.thewardome.com/hotels",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "farmageddon",
+      "url": "https://basecon.io/cons/farmageddon",
+      "name": "Farmageddon",
+      "edition": "2027",
+      "title": "Farmageddon 2027",
+      "starts": "2027-04-23",
+      "ends": "2027-04-25",
+      "status": "verified",
+      "city": "Farmer City",
+      "country": "US",
+      "state": "IL",
+      "region": "Midwest",
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://farmageddon137.com/",
+      "source": "FanCons 2026 schedule",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "rising-phoenix-gamecon",
+      "url": "https://basecon.io/cons/rising-phoenix-gamecon",
+      "name": "Rising Phoenix GameCon",
+      "edition": "2027",
+      "title": "Rising Phoenix GameCon 2027",
+      "starts": "2027-04-23",
+      "ends": "2027-04-25",
+      "status": "verified",
+      "city": "Milford",
+      "country": "US",
+      "state": "MA",
+      "region": "Northeast",
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://risingphoenixgamecon.com/",
+      "tickets_url": "https://risingphoenixgamecon.com/registration/",
+      "hotel_url": "https://risingphoenixgamecon.com/hotel-info/",
+      "run_a_game_url": "https://risingphoenixgamecon.com/gm-levels/",
+      "source": "Rising Phoenix GameCon official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "mega-xp",
+      "url": "https://basecon.io/cons/mega-xp",
+      "name": "MEGA XP",
+      "edition": "2027",
+      "title": "MEGA XP 2027",
+      "starts": "2027-04-24",
+      "ends": "2027-04-25",
+      "status": "verified",
+      "city": "Mexico City",
+      "country": "MX",
+      "state": "CMX",
+      "region": "Mexico",
+      "games": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://megaxp.com.mx/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "davecon",
+      "url": "https://basecon.io/cons/davecon",
+      "name": "DaveCon",
+      "edition": "2027",
+      "title": "DaveCon 2027",
+      "starts": "2027-04-30",
+      "ends": "2027-05-02",
+      "status": "verified",
+      "city": "Bloomington",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.davecon.org/",
+      "schedule_url": "https://www.davecon.org/schedule",
+      "hotel_url": "https://www.davecon.org/hotel-reservations",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "lexicon",
+      "url": "https://basecon.io/cons/lexicon",
+      "name": "Lexicon",
+      "edition": "2027",
+      "title": "Lexicon 2027",
+      "starts": "2027-04-30",
+      "ends": "2027-05-02",
+      "status": "verified",
+      "city": "Lexington",
+      "country": "US",
+      "state": "KY",
+      "region": "South",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://lexicongaming.com/",
+      "tickets_url": "https://lexicongaming.com/index.php?page=badges",
+      "schedule_url": "https://lexicongaming.com/index.php?page=events",
+      "source": "Lexicon official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "fallscon",
+      "url": "https://basecon.io/cons/fallscon",
+      "name": "FallsCon",
+      "edition": "2027",
+      "title": "FallsCon 2027",
+      "starts": "2027-05-07",
+      "ends": "2027-05-09",
+      "status": "verified",
+      "city": "Wichita Falls",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.fallscon.net/",
+      "tickets_url": "https://www.fallscon.net/badges",
+      "schedule_url": "https://www.fallscon.net/events",
+      "hotel_url": "https://www.fallscon.net/hotels",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "tejas-spiel",
+      "url": "https://basecon.io/cons/tejas-spiel",
+      "name": "Tejas Spiel",
+      "edition": "2027",
+      "title": "Tejas Spiel 2027",
+      "starts": "2027-05-07",
+      "ends": "2027-05-09",
+      "status": "verified",
+      "city": "Seguin",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://www.tejasspiel.com/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "wagoncon",
+      "url": "https://basecon.io/cons/wagoncon",
+      "name": "WagonCon",
+      "edition": "2027",
+      "title": "WagonCon 2027",
+      "starts": "2027-05-07",
+      "ends": "2027-05-09",
+      "status": "verified",
+      "city": "The Dalles",
+      "country": "US",
+      "state": "OR",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://wagoncon.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "conclash",
+      "url": "https://basecon.io/cons/conclash",
+      "name": "Conclash",
+      "edition": "V",
+      "title": "Conclash V",
+      "starts": "2027-05-14",
+      "ends": "2027-05-15",
+      "status": "verified",
+      "city": "Provo",
+      "country": "US",
+      "state": "UT",
+      "region": "West",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.conclash.com/",
+      "tickets_url": "https://www.conclash.com/registration",
+      "source": "Official site",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "slug": "cheyenne-gaming-convention",
+      "url": "https://basecon.io/cons/cheyenne-gaming-convention",
+      "name": "Cheyenne Gaming Convention",
+      "edition": "2027",
+      "title": "Cheyenne Gaming Convention 2027",
+      "starts": "2027-05-28",
+      "ends": "2027-05-30",
+      "status": "verified",
+      "city": "Cheyenne",
+      "country": "US",
+      "state": "WY",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://cheyennegamingconvention.com/",
+      "schedule_url": "https://www.cheyennegamingconvention.com/not-available-yetcoming-soon",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "gamex-strategicon",
+      "url": "https://basecon.io/cons/gamex-strategicon",
+      "name": "Gamex (Strategicon)",
+      "edition": "2027",
+      "title": "Gamex (Strategicon) 2027",
+      "starts": "2027-05-28",
+      "ends": "2027-05-31",
+      "status": "verified",
+      "city": "Los Angeles",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://www.strategicon.net/",
+      "tickets_url": "https://www.strategicon.net/?register",
+      "schedule_url": "https://www.strategicon.net/?events",
+      "hotel_url": "https://www.strategicon.net/?hotel",
+      "run_a_game_url": "https://www.strategicon.net/?events_needing_gm",
+      "source": "Strategicon official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "prairiecon",
+      "url": "https://basecon.io/cons/prairiecon",
+      "name": "PrairieCon",
+      "edition": "2027",
+      "title": "PrairieCon 2027",
+      "starts": "2027-05-28",
+      "ends": "2027-05-30",
+      "status": "verified",
+      "city": "Brandon",
+      "country": "CA",
+      "state": "MB",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.prairiecon.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "origins-game-fair",
+      "url": "https://basecon.io/cons/origins-game-fair",
+      "name": "Origins Game Fair",
+      "edition": "2027",
+      "title": "Origins Game Fair 2027",
+      "starts": "2027-06-09",
+      "ends": "2027-06-13",
+      "status": "verified",
+      "city": "Columbus",
+      "country": "US",
+      "state": "OH",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.originsgamefair.com/",
+      "tickets_url": "https://www.originsgamefair.com/get-a-badge",
+      "schedule_url": "https://www.originsgamefair.com/events",
+      "run_a_game_url": "https://www.originsgamefair.com/gm-how-to",
+      "source": "GAMA event listing",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "cny-rpg-con",
+      "url": "https://basecon.io/cons/cny-rpg-con",
+      "name": "CNY RPG Con",
+      "edition": "2027",
+      "title": "CNY RPG Con 2027",
+      "starts": "2027-06-10",
+      "ends": "2027-06-12",
+      "status": "verified",
+      "city": "New Hartford",
+      "country": "US",
+      "state": "NY",
+      "region": "Northeast",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://cnyrpgcon.com/",
+      "source": "CNY RPG Con official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "omg-con",
+      "url": "https://basecon.io/cons/omg-con",
+      "name": "OMG!con",
+      "edition": "2027",
+      "title": "OMG!con 2027",
+      "starts": "2027-06-11",
+      "ends": "2027-06-13",
+      "status": "verified",
+      "city": "Owensboro",
+      "country": "US",
+      "state": "KY",
+      "region": "South",
+      "games": [
+        "rpg",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "card"
+      ],
+      "official_site": "https://omgcon.com/",
+      "tickets_url": "https://omgcon.com/registration",
+      "schedule_url": "https://omgcon.com/#/",
+      "hotel_url": "https://omgcon.com/hotels",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "saltcon-summer",
+      "url": "https://basecon.io/cons/saltcon-summer",
+      "name": "SaltCON Summer",
+      "edition": "2027",
+      "title": "SaltCON Summer 2027",
+      "starts": "2027-06-11",
+      "ends": "2027-06-13",
+      "status": "verified",
+      "city": "Layton",
+      "country": "US",
+      "state": "UT",
+      "region": "West",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.saltcon.com/",
+      "schedule_url": "https://saltcon.com/",
+      "hotel_url": "https://saltcon.com/dates-and-venue/",
+      "source": "SaltCON official site",
+      "last_checked": "2026-11-28"
+    },
+    {
+      "slug": "slvrpg-con",
+      "url": "https://basecon.io/cons/slvrpg-con",
+      "name": "SLVRPG Con",
+      "edition": "2027",
+      "title": "SLVRPG Con 2027",
+      "starts": "2027-06-12",
+      "ends": "2027-06-13",
+      "status": "verified",
+      "city": "Alamosa",
+      "country": "US",
+      "state": "CO",
+      "region": "West",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://slvrpg.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "y-con-gaming-and-comics-convention",
+      "url": "https://basecon.io/cons/y-con-gaming-and-comics-convention",
+      "name": "Y-CON Gaming & Comics Convention",
+      "edition": "2027",
+      "title": "Y-CON Gaming & Comics Convention 2027",
+      "starts": "2027-06-18",
+      "ends": "2027-06-20",
+      "status": "verified",
+      "city": "Yarmouth",
+      "country": "CA",
+      "state": "NS",
+      "region": "Canada",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://yarmouthcon.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "miscon",
+      "url": "https://basecon.io/cons/miscon",
+      "name": "MisCon",
+      "edition": "41",
+      "title": "MisCon 41",
+      "starts": "2027-06-24",
+      "ends": "2027-06-27",
+      "status": "verified",
+      "city": "Missoula",
+      "country": "US",
+      "state": "MT",
+      "region": "West",
+      "games": [
+        "scifi",
+        "rpg",
+        "board",
+        "cosplay"
+      ],
+      "games_included": [
+        "scifi",
+        "rpg",
+        "board",
+        "cosplay"
+      ],
+      "official_site": "https://www.miscon.org/",
+      "tickets_url": "https://www.miscon.org/registration/",
+      "run_a_game_url": "https://www.miscon.org/gaming/gm-dashboard.php",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "game-con-canada",
+      "url": "https://basecon.io/cons/game-con-canada",
+      "name": "Game Con Canada",
+      "edition": "2027",
+      "title": "Game Con Canada 2027",
+      "starts": "2027-06-25",
+      "ends": "2027-06-27",
+      "status": "verified",
+      "city": "Edmonton",
+      "country": "CA",
+      "state": "AB",
+      "region": "Canada",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://gameconcanada.com/",
+      "tickets_url": "https://gameconcanada.com/buy-tickets/",
+      "schedule_url": "https://gameconcanada.com/tournaments/",
+      "hotel_url": "https://gameconcanada.com/hotels/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "pax-unplugged-houston",
+      "url": "https://basecon.io/cons/pax-unplugged-houston",
+      "name": "PAX Unplugged Houston",
+      "edition": "2027",
+      "title": "PAX Unplugged Houston 2027",
+      "starts": "2027-06-25",
+      "ends": "2027-06-27",
+      "status": "verified",
+      "city": "Houston",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://unplugged.paxsite.com/",
+      "source": "PAX official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "kingcon",
+      "url": "https://basecon.io/cons/kingcon",
+      "name": "KingCon",
+      "edition": "2027",
+      "title": "KingCon 2027",
+      "starts": "2027-07-09",
+      "ends": "2027-07-11",
+      "status": "verified",
+      "city": "Kentville",
+      "country": "CA",
+      "state": "NS",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://kingcon.ktabs.ca/",
+      "tickets_url": "https://kingcon.ktabs.ca/cost/",
+      "schedule_url": "https://kingcon.ktabs.ca/events/",
+      "source": "Meeple Mountain convention guide",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "shore-leave",
+      "url": "https://basecon.io/cons/shore-leave",
+      "name": "Shore Leave",
+      "edition": "2027",
+      "title": "Shore Leave 2027",
+      "starts": "2027-07-09",
+      "ends": "2027-07-11",
+      "status": "verified",
+      "city": "Lancaster",
+      "country": "US",
+      "state": "PA",
+      "region": "Northeast",
+      "games": [
+        "scifi",
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "scifi",
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.shore-leave.com/",
+      "tickets_url": "https://www.shore-leave.com/shopping/registration/",
+      "schedule_url": "https://www.shore-leave.com/activities/programming/",
+      "hotel_url": "https://www.shore-leave.com/information/hotel/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "southern-fried-gaming-expo",
+      "url": "https://basecon.io/cons/southern-fried-gaming-expo",
+      "name": "Southern-Fried Gaming Expo",
+      "edition": "2027",
+      "title": "Southern-Fried Gaming Expo 2027",
+      "starts": "2027-07-16",
+      "ends": "2027-07-18",
+      "status": "verified",
+      "city": "Atlanta",
+      "country": "US",
+      "state": "GA",
+      "region": "South",
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://www.southernfriedgamingexpo.com/",
+      "source": "Southern-Fried Gaming Expo official site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "gcx-gaming-community-expo",
+      "url": "https://basecon.io/cons/gcx-gaming-community-expo",
+      "name": "GCX (Gaming Community Expo)",
+      "edition": "2027",
+      "title": "GCX (Gaming Community Expo) 2027",
+      "starts": "2027-07-23",
+      "ends": "2027-07-25",
+      "status": "verified",
+      "city": "Orlando",
+      "country": "US",
+      "state": "FL",
+      "region": "South",
+      "games": [
+        "video",
+        "board",
+        "card",
+        "rpg",
+        "cosplay"
+      ],
+      "games_included": [
+        "video",
+        "board",
+        "card",
+        "rpg",
+        "cosplay"
+      ],
+      "official_site": "https://gcxevent.com/",
+      "tickets_url": "https://tickets.gcxevent.com/e/gcx-2027/tickets",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "ironweld",
+      "url": "https://basecon.io/cons/ironweld",
+      "name": "Ironweld",
+      "edition": "2027",
+      "title": "Ironweld 2027",
+      "starts": "2027-07-23",
+      "ends": "2027-07-25",
+      "status": "verified",
+      "city": "Lincoln",
+      "country": "US",
+      "state": "RI",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://wickeddicey.com/events/ironweld/",
+      "tickets_url": "https://wickeddicey.com/product-category/ironweld/",
+      "schedule_url": "https://wickeddicey.com/events/ironweld/",
+      "hotel_url": "https://wickeddicey.com/hotel-room-blocks/",
+      "source": "Wicked Dicey official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "gen-con",
+      "url": "https://basecon.io/cons/gen-con",
+      "name": "Gen Con",
+      "edition": "2027",
+      "title": "Gen Con 2027",
+      "starts": "2027-08-05",
+      "ends": "2027-08-08",
+      "status": "verified",
+      "city": "Indianapolis",
+      "country": "US",
+      "state": "IN",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.gencon.com/",
+      "tickets_url": "https://www.gencon.com/gen-con-indy/your_badge",
+      "schedule_url": "https://www.gencon.com/events",
+      "hotel_url": "https://www.gencon.com/gen-con-indy/housing_travel",
+      "source": "Gen Con future dates",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "hijinx-con",
+      "url": "https://basecon.io/cons/hijinx-con",
+      "name": "HiJinx Con",
+      "edition": "2027",
+      "title": "HiJinx Con 2027",
+      "starts": "2027-08-13",
+      "ends": "2027-08-15",
+      "status": "verified",
+      "city": "West Lebanon",
+      "country": "US",
+      "state": "NH",
+      "region": "Northeast",
+      "games": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://www.hijinxcon.com/",
+      "source": "HiJinx Con official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "osr-con",
+      "url": "https://basecon.io/cons/osr-con",
+      "name": "OSR CON",
+      "edition": "2027",
+      "title": "OSR CON 2027",
+      "starts": "2027-08-20",
+      "ends": "2027-08-21",
+      "status": "verified",
+      "city": "Andover",
+      "country": "US",
+      "state": "MA",
+      "region": "Northeast",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.osrcon.com/",
+      "hotel_url": "https://www.hilton.com/en/hotels/bosordt-doubletree-boston-andover/",
+      "source": "OSR CON official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "nova-open",
+      "url": "https://basecon.io/cons/nova-open",
+      "name": "NOVA Open",
+      "edition": "2027",
+      "title": "NOVA Open 2027",
+      "starts": "2027-09-01",
+      "ends": "2027-09-05",
+      "status": "verified",
+      "city": "Washington",
+      "country": "US",
+      "state": "DC",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.novaopen.com/",
+      "hotel_url": "https://www.novaopen.com/hotels",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "gateway-strategicon",
+      "url": "https://basecon.io/cons/gateway-strategicon",
+      "name": "Gateway (Strategicon)",
+      "edition": "2027",
+      "title": "Gateway (Strategicon) 2027",
+      "starts": "2027-09-03",
+      "ends": "2027-09-06",
+      "status": "verified",
+      "city": "Los Angeles",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://www.strategicon.net/",
+      "tickets_url": "https://www.strategicon.net/?register",
+      "schedule_url": "https://www.strategicon.net/?events",
+      "hotel_url": "https://www.strategicon.net/?hotel",
+      "run_a_game_url": "https://www.strategicon.net/?events_needing_gm",
+      "source": "Strategicon official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "grandcon",
+      "url": "https://basecon.io/cons/grandcon",
+      "name": "GrandCon",
+      "edition": "2027",
+      "title": "GrandCon 2027",
+      "starts": "2027-09-03",
+      "ends": "2027-09-05",
+      "status": "verified",
+      "city": "Grand Rapids",
+      "country": "US",
+      "state": "MI",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.grand-con.com/",
+      "tickets_url": "https://www.grand-con.com/grandconregistration",
+      "hotel_url": "https://www.grand-con.com/grandconhotelstay",
+      "run_a_game_url": "https://www.grand-con.com/gamemasters",
+      "source": "DeVos Place event page",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "saltcon-end-of-summer",
+      "url": "https://basecon.io/cons/saltcon-end-of-summer",
+      "name": "SaltCON End of Summer",
+      "edition": "2027",
+      "title": "SaltCON End of Summer 2027",
+      "starts": "2027-09-03",
+      "ends": "2027-09-05",
+      "status": "verified",
+      "city": "Layton",
+      "country": "US",
+      "state": "UT",
+      "region": "West",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.saltcon.com/",
+      "schedule_url": "https://saltcon.com/",
+      "hotel_url": "https://saltcon.com/dates-and-venue/",
+      "source": "SaltCON official site",
+      "last_checked": "2026-11-28"
+    },
+    {
+      "slug": "wggcon",
+      "url": "https://basecon.io/cons/wggcon",
+      "name": "WGGCon",
+      "edition": "2027",
+      "title": "WGGCon 2027",
+      "starts": "2027-09-03",
+      "ends": "2027-09-05",
+      "status": "verified",
+      "city": "Croton-on-Hudson",
+      "country": "US",
+      "state": "NY",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.westchestergaming.org/wggcon/",
+      "source": "WGGCon official page",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "skalcon",
+      "url": "https://basecon.io/cons/skalcon",
+      "name": "SkålCon",
+      "edition": "2027",
+      "title": "SkålCon 2027",
+      "starts": "2027-09-24",
+      "ends": "2027-09-26",
+      "status": "verified",
+      "city": "Plymouth",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://skalcon.org/",
+      "schedule_url": "https://skalcon.org/schedule/",
+      "source": "Twin Cities Geek 2026 Minnesota guide",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "gtg-con",
+      "url": "https://basecon.io/cons/gtg-con",
+      "name": "GTG CON",
+      "edition": "Fall 2027",
+      "title": "GTG CON Fall 2027",
+      "starts": "2027-09-25",
+      "ends": "2027-09-25",
+      "status": "verified",
+      "city": "Georgetown",
+      "country": "US",
+      "state": "IN",
+      "region": "Midwest",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.goodtabletopgaming.com/gtgcon",
+      "source": "Official site",
+      "last_checked": "2026-12-07"
+    },
+    {
+      "slug": "nuke-con",
+      "url": "https://basecon.io/cons/nuke-con",
+      "name": "Nuke-Con",
+      "edition": "2027",
+      "title": "Nuke-Con 2027",
+      "starts": "2027-10-01",
+      "ends": "2027-10-03",
+      "status": "verified",
+      "city": "Council Bluffs",
+      "country": "US",
+      "state": "IA",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "cosplay"
+      ],
+      "official_site": "https://www.nuke-con.com/",
+      "tickets_url": "https://www.nuke-con.com/fs/register/88/Nuke-Con+2027",
+      "schedule_url": "https://www.nuke-con.com/events/",
+      "hotel_url": "https://www.nuke-con.com/venue/",
+      "run_a_game_url": "https://www.nuke-con.com/fs/submit-event/88/Nuke-Con+2027",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "pittsburgh-gaming-expo",
+      "url": "https://basecon.io/cons/pittsburgh-gaming-expo",
+      "name": "Pittsburgh Gaming Expo",
+      "edition": "2027",
+      "title": "Pittsburgh Gaming Expo 2027",
+      "starts": "2027-10-01",
+      "ends": "2027-10-03",
+      "status": "verified",
+      "city": "Monroeville",
+      "country": "US",
+      "state": "PA",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "cosplay"
+      ],
+      "official_site": "https://www.pittsburghgamingexpo.com/",
+      "schedule_url": "https://pittsburghgamingexpo.com/schedule",
+      "hotel_url": "https://pittsburghgamingexpo.com/hotel",
+      "run_a_game_url": "https://pittsburghgamingexpo.com/gm-application",
+      "source": "Pittsburgh Gaming Expo official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "rincon-tabletop-games-convention",
+      "url": "https://basecon.io/cons/rincon-tabletop-games-convention",
+      "name": "Rincon Tabletop Games Convention",
+      "edition": "2027",
+      "title": "Rincon Tabletop Games Convention 2027",
+      "starts": "2027-10-01",
+      "ends": "2027-10-03",
+      "status": "verified",
+      "city": "Tucson",
+      "country": "US",
+      "state": "AZ",
+      "region": "West",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://rincongames.com/",
+      "tickets_url": "https://rincongames.com/wp-content/uploads/2026/07/2026-buffet-menu.pdf",
+      "schedule_url": "https://rincongames.com/calendar/",
+      "hotel_url": "https://rincongames.com/wp-content/uploads/2026/07/RinCon-hotel-instrux-2026.pdf",
+      "run_a_game_url": "https://gm.rincongames.com/web/",
+      "source": "Rincon Tabletop Games Convention official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "icon",
+      "url": "https://basecon.io/cons/icon",
+      "name": "iCON",
+      "edition": "2027",
+      "title": "iCON 2027",
+      "starts": "2027-10-07",
+      "ends": "2027-10-09",
+      "status": "verified",
+      "city": "Idaho Falls",
+      "country": "US",
+      "state": "ID",
+      "region": "West",
+      "games": [
+        "board",
+        "rpg"
+      ],
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://icongaming.us/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "gamehole-con",
+      "url": "https://basecon.io/cons/gamehole-con",
+      "name": "Gamehole Con",
+      "edition": "2027",
+      "title": "Gamehole Con 2027",
+      "starts": "2027-10-14",
+      "ends": "2027-10-17",
+      "status": "verified",
+      "city": "Madison",
+      "country": "US",
+      "state": "WI",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://gameholecon.com/",
+      "tickets_url": "https://gameholecon.com/registration",
+      "schedule_url": "https://gameholecon.com/events",
+      "hotel_url": "https://gameholecon.com/hotel",
+      "run_a_game_url": "https://gameholecon.com/event",
+      "source": "Gamehole Con official site",
+      "last_checked": "2026-11-16"
+    },
+    {
+      "slug": "cochrane-rpg-convention",
+      "url": "https://basecon.io/cons/cochrane-rpg-convention",
+      "name": "Cochrane RPG Convention",
+      "edition": "2027",
+      "title": "Cochrane RPG Convention 2027",
+      "starts": "2027-10-17",
+      "ends": "2027-10-17",
+      "status": "verified",
+      "city": "Cochrane",
+      "country": "CA",
+      "state": "AB",
+      "region": "Canada",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://cochranerpgcon.github.io/",
+      "source": "Cochrane RPG Convention official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "carnage",
+      "url": "https://basecon.io/cons/carnage",
+      "name": "Carnage",
+      "edition": "2027",
+      "title": "Carnage 2027",
+      "starts": "2027-10-22",
+      "ends": "2027-10-24",
+      "status": "verified",
+      "city": "Killington",
+      "country": "US",
+      "state": "VT",
+      "region": "Northeast",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.carnagecon.com/",
+      "hotel_url": "https://carnagecon.com/lodging/",
+      "run_a_game_url": "https://carnagecon.com/gm-faq/",
+      "source": "Carnage official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "tsunamicon",
+      "url": "https://basecon.io/cons/tsunamicon",
+      "name": "TsunamiCon",
+      "edition": "2027",
+      "title": "TsunamiCon 2027",
+      "starts": "2027-10-22",
+      "ends": "2027-10-24",
+      "status": "verified",
+      "city": "Wichita",
+      "country": "US",
+      "state": "KS",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.tsunamicon.org/",
+      "tickets_url": "https://www.tsunamicon.org/registration/",
+      "schedule_url": "https://www.tsunamicon.org/schedule/",
+      "run_a_game_url": "https://www.tsunamicon.org/gamemastering/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "egg-con",
+      "url": "https://basecon.io/cons/egg-con",
+      "name": "EGG CON",
+      "edition": "2027",
+      "title": "EGG CON 2027",
+      "starts": "2027-11-03",
+      "ends": "2027-11-07",
+      "status": "verified",
+      "city": "Lake Geneva",
+      "country": "US",
+      "state": "WI",
+      "region": "Midwest",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://eggcon.fun/",
+      "schedule_url": "https://eggcon.fun/events_schedule.html",
+      "hotel_url": "https://eggcon.fun/lodging.html",
+      "source": "Con's own site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "lodge-con",
+      "url": "https://basecon.io/cons/lodge-con",
+      "name": "Lodge Con",
+      "edition": "2027",
+      "title": "Lodge Con 2027",
+      "starts": "2027-11-05",
+      "ends": "2027-11-07",
+      "status": "verified",
+      "city": "Peotone",
+      "country": "US",
+      "state": "IL",
+      "region": "Midwest",
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://lodgecon.org/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "acadecon",
+      "url": "https://basecon.io/cons/acadecon",
+      "name": "AcadeCon",
+      "edition": "2027",
+      "title": "AcadeCon 2027",
+      "starts": "2027-11-11",
+      "ends": "2027-11-13",
+      "status": "verified",
+      "city": "Dayton",
+      "country": "US",
+      "state": "OH",
+      "region": "Midwest",
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://acadecon.com/",
+      "tickets_url": "https://acadecon.com/event-info",
+      "schedule_url": "https://acadecon.com/events/",
+      "hotel_url": "https://acadecon.com/event-info",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "ludicon",
+      "url": "https://basecon.io/cons/ludicon",
+      "name": "Ludicon",
+      "edition": "2027",
+      "title": "Ludicon 2027",
+      "starts": "2027-11-12",
+      "ends": "2027-11-14",
+      "status": "verified",
+      "city": "Montréal",
+      "country": "CA",
+      "state": "QC",
+      "region": "Canada",
+      "games": [
+        "board",
+        "rpg"
+      ],
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://www.ludicon.ca/",
+      "source": "Meeple Mountain convention guide",
+      "last_checked": "2026-11-25"
+    },
+    {
+      "slug": "winonacon",
+      "url": "https://basecon.io/cons/winonacon",
+      "name": "WinonaCon",
+      "edition": "2027",
+      "title": "WinonaCon 2027",
+      "starts": "2027-11-19",
+      "ends": "2027-11-21",
+      "status": "verified",
+      "city": "Winona",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.winonacon.com/",
+      "tickets_url": "https://winonacon.com/category/badge-news/",
+      "source": "WinonaCon official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "adirondacon",
+      "url": "https://basecon.io/cons/adirondacon",
+      "name": "Adirondacon",
+      "edition": "2027",
+      "title": "Adirondacon 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Hudson Falls",
+      "country": "US",
+      "state": "NY",
+      "region": "Northeast",
+      "games": [
+        "board",
+        "rpg",
+        "card"
+      ],
+      "games_included": [
+        "board",
+        "rpg",
+        "card"
+      ],
+      "official_site": "http://www.adirondacon.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "adventurecon",
+      "url": "https://basecon.io/cons/adventurecon",
+      "name": "AdventureCon",
+      "edition": "2027",
+      "title": "AdventureCon 2027",
+      "status": "expected",
+      "expected": "June 2027",
+      "city": "Rogers",
+      "country": "US",
+      "state": "AR",
+      "region": "South",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://adventure-con.com/",
+      "tickets_url": "https://adventure-con.com/pricing",
+      "schedule_url": "https://adventure-con.com/tournaments",
+      "source": "AdventureCon official site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "arkham-con",
+      "url": "https://basecon.io/cons/arkham-con",
+      "name": "Arkham Con",
+      "edition": "2027",
+      "title": "Arkham Con 2027",
+      "status": "expected",
+      "expected": "October 2027",
+      "city": "Roseville",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "card",
+        "rpg"
+      ],
+      "official_site": "https://arkhamcon.org/",
+      "schedule_url": "https://arkhamcon.org/schedule/",
+      "source": "Twin Cities Geek 2026 Minnesota guide",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "arnecon",
+      "url": "https://basecon.io/cons/arnecon",
+      "name": "ArneCon",
+      "edition": "2027",
+      "title": "ArneCon 2027",
+      "status": "expected",
+      "expected": "October 2027",
+      "city": "St. Louis Park",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.tfott.com/arnecon",
+      "schedule_url": "https://www.tfott.com/arnecon",
+      "run_a_game_url": "https://www.tfott.com/arnecon#host",
+      "source": "Twin Cities Geek 2026 Minnesota guide",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "aardcon",
+      "url": "https://basecon.io/cons/aardcon",
+      "name": "Aärdcon",
+      "edition": "2027",
+      "title": "Aärdcon 2027",
+      "status": "expected",
+      "expected": "June 2027",
+      "city": "Calgary",
+      "country": "CA",
+      "state": "AB",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.aardcon.com/",
+      "tickets_url": "https://www.aardcon.com/tickets/",
+      "schedule_url": "https://www.aardcon.com/events/",
+      "source": "Meeple Mountain convention guide",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "cangames",
+      "url": "https://basecon.io/cons/cangames",
+      "name": "CanGames",
+      "edition": "2027",
+      "title": "CanGames 2027",
+      "status": "expected",
+      "expected": "May 2027",
+      "city": "Ottawa",
+      "country": "CA",
+      "state": "ON",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://cangames.ca/",
+      "tickets_url": "https://cangames.ca/product/buy-a-badge/",
+      "schedule_url": "https://cangames.ca/schedule/",
+      "run_a_game_url": "https://cangames.ca/cangames-2025/registerasgm/",
+      "source": "Meeple Mountain convention guide",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "chaosium-impromptu-con",
+      "url": "https://basecon.io/cons/chaosium-impromptu-con",
+      "name": "Chaosium Impromptu Con",
+      "edition": "2027",
+      "title": "Chaosium Impromptu Con 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "online": "only",
+      "country": "ONLINE",
+      "region": "Online",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.chaosium.com/blogimpromptu-con-is-back-november-13th15th-on-chaosium-discord/",
+      "tickets_url": "https://www.chaosium.com/login.php?action=create_account",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "charcon",
+      "url": "https://basecon.io/cons/charcon",
+      "name": "CharCon",
+      "edition": "2027",
+      "title": "CharCon 2027",
+      "status": "expected",
+      "expected": "July 2027",
+      "city": "Charleston",
+      "country": "US",
+      "state": "WV",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.charcon.org/",
+      "tickets_url": "https://www.charcon.org/#registration",
+      "hotel_url": "https://www.charcon.org/#lodging",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "convention-zero",
+      "url": "https://basecon.io/cons/convention-zero",
+      "name": "Convention Zero",
+      "edition": "2027",
+      "title": "Convention Zero 2027",
+      "status": "expected",
+      "expected": "2027",
+      "online": "only",
+      "country": "ONLINE",
+      "region": "Online",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://conventionzero.carrd.co/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "dirty20",
+      "url": "https://basecon.io/cons/dirty20",
+      "name": "Dirty20",
+      "edition": "2027",
+      "title": "Dirty20 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Burbank",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.titmousefoundation.org/dirty20",
+      "schedule_url": "https://www.titmousefoundation.org/schedule",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "dragonflight",
+      "url": "https://basecon.io/cons/dragonflight",
+      "name": "Dragonflight",
+      "edition": "2027",
+      "title": "Dragonflight 2027",
+      "status": "expected",
+      "expected": "August 2027",
+      "city": "Bellevue",
+      "country": "US",
+      "state": "WA",
+      "region": "West",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.dragonflight.org/",
+      "source": "Board game conventions wiki (r/boardgames mirror)",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "enbicon",
+      "url": "https://basecon.io/cons/enbicon",
+      "name": "Enbicon",
+      "edition": "2027",
+      "title": "Enbicon 2027",
+      "status": "expected",
+      "expected": "September 2027",
+      "city": "Fredericton",
+      "country": "CA",
+      "state": "NB",
+      "region": "Canada",
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://enbicon.ca/",
+      "tickets_url": "https://enbicon.ca/2026/09/03/get-your-badges-2/",
+      "schedule_url": "https://enbicon.ca/2025-schedule-of-events/",
+      "source": "Meeple Mountain convention guide",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "euroquest",
+      "url": "https://basecon.io/cons/euroquest",
+      "name": "EuroQuest",
+      "edition": "2027",
+      "title": "EuroQuest 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Pikesville",
+      "country": "US",
+      "state": "MD",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://www.euroquestcon.com/",
+      "tickets_url": "https://www.euroquestcon.com/index.php/home/full-register/",
+      "schedule_url": "https://www.euroquestcon.com/index.php/schedule/",
+      "hotel_url": "https://www.euroquestcon.com/?page_id=65",
+      "run_a_game_url": "https://www.euroquestcon.com/index.php/volunteer/gm-info/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "foco-boco",
+      "url": "https://basecon.io/cons/foco-boco",
+      "name": "FoCo BoCo",
+      "edition": "2027",
+      "title": "FoCo BoCo 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Fort Collins",
+      "country": "US",
+      "state": "CO",
+      "region": "West",
+      "games": [
+        "board",
+        "rpg"
+      ],
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://tgplibrary.org/foco-boco/",
+      "tickets_url": "https://www.zeffy.com/en-US/ticketing/foco-boco-game-convention",
+      "schedule_url": "https://tgplibrary.org/events",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "game-con-junction",
+      "url": "https://basecon.io/cons/game-con-junction",
+      "name": "Game Con Junction",
+      "edition": "2027",
+      "title": "Game Con Junction 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Louisville",
+      "country": "US",
+      "state": "KY",
+      "region": "South",
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://gameconjunction.com/",
+      "tickets_url": "https://gameconjunction.com/#tickets",
+      "schedule_url": "https://aftergame.app/events/2455a998-bf33-4e6f-8b51-72ca1fb6ab5a/schedule",
+      "hotel_url": "https://app.marriott.com/reslink?id=1768408077017&key=GRP&app=resvlink",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "grinb-fest",
+      "url": "https://basecon.io/cons/grinb-fest",
+      "name": "Grinb Fest",
+      "edition": "2027",
+      "title": "Grinb Fest 2027",
+      "status": "expected",
+      "expected": "September 2027",
+      "city": "Villahermosa",
+      "country": "MX",
+      "state": "TAB",
+      "region": "Mexico",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://elcharcodegrinb.com/grinbfest/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "lfg-con",
+      "url": "https://basecon.io/cons/lfg-con",
+      "name": "LFG CON",
+      "edition": "2027",
+      "title": "LFG CON 2027",
+      "status": "expected",
+      "expected": "August 2027",
+      "city": "Burbank",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://lfg-con.com/",
+      "tickets_url": "https://lfg-con.com/attend/get-badge",
+      "schedule_url": "https://lfg-con.com/eventschedule",
+      "hotel_url": "https://lfg-con.com/about/travel-&-accomodation",
+      "run_a_game_url": "https://lfg-con.com/attend/host-a-game",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "miskatonic-repository-con",
+      "url": "https://basecon.io/cons/miskatonic-repository-con",
+      "name": "Miskatonic Repository Con",
+      "edition": "2027",
+      "title": "Miskatonic Repository Con 2027",
+      "status": "expected",
+      "expected": "October 2027",
+      "online": "only",
+      "country": "ONLINE",
+      "region": "Online",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.chaosium.com/blog/tag/Miskatonic+Repository",
+      "tickets_url": "https://www.chaosium.com/login.php?action=create_account",
+      "source": "Chaosium's blog",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "mutantcon",
+      "url": "https://basecon.io/cons/mutantcon",
+      "name": "MutantCon",
+      "edition": "2027",
+      "title": "MutantCon 2027",
+      "status": "expected",
+      "expected": "Fall 2027",
+      "city": "Sunriver",
+      "country": "US",
+      "state": "OR",
+      "region": "West",
+      "games_included": [
+        "rpg",
+        "board",
+        "minis",
+        "cosplay"
+      ],
+      "official_site": "https://www.mutantcon.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "mythic-con",
+      "url": "https://basecon.io/cons/mythic-con",
+      "name": "Mythic Con",
+      "edition": "2027",
+      "title": "Mythic Con 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Charlotte",
+      "country": "US",
+      "state": "NC",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "https://gamesforallevents.com/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "ntrpg-con",
+      "url": "https://basecon.io/cons/ntrpg-con",
+      "name": "NTRPG Con",
+      "edition": "2027",
+      "title": "NTRPG Con 2027",
+      "status": "expected",
+      "expected": "June 2027",
+      "city": "Irving",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://www.ntrpgcon.com/",
+      "source": "NTRPG Con official site",
+      "last_checked": "2026-10-27"
+    },
+    {
+      "slug": "nashville-tabletop-day",
+      "url": "https://basecon.io/cons/nashville-tabletop-day",
+      "name": "Nashville Tabletop Day",
+      "edition": "2027",
+      "title": "Nashville Tabletop Day 2027",
+      "status": "expected",
+      "expected": "April 2027",
+      "city": "Nashville",
+      "country": "US",
+      "state": "TN",
+      "region": "South",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.nashvilletabletopday.com/",
+      "tickets_url": "https://www.nashvilletabletopday.com/#registration",
+      "schedule_url": "https://www.nashvilletabletopday.com/#schedule",
+      "source": "Meeple Mountain board game convention guide",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "necrocon",
+      "url": "https://basecon.io/cons/necrocon",
+      "name": "NecroCon",
+      "edition": "2027",
+      "title": "NecroCon 2027",
+      "status": "expected",
+      "expected": "October 2027",
+      "city": "Milwaukee",
+      "country": "US",
+      "state": "WI",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "card"
+      ],
+      "official_site": "https://www.pathofthenecromancer.com/necrocon/",
+      "tickets_url": "https://www.pathofthenecromancer.com/https:/www.pathofthenecromancer.com/official-store/necrocon-2026-ticket-early-bird/",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "next-turn",
+      "url": "https://basecon.io/cons/next-turn",
+      "name": "Next Turn",
+      "edition": "2027",
+      "title": "Next Turn 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Northampton",
+      "country": "US",
+      "state": "MA",
+      "region": "Northeast",
+      "games": [
+        "rpg",
+        "board"
+      ],
+      "games_included": [
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.nextturn.org/",
+      "hotel_url": "https://www.nextturn.org/hotels",
+      "source": "Con's own site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "onyx-path-virtual-game-convention",
+      "url": "https://basecon.io/cons/onyx-path-virtual-game-convention",
+      "name": "Onyx Path Virtual Game Convention",
+      "edition": "2027",
+      "title": "Onyx Path Virtual Game Convention 2027",
+      "status": "expected",
+      "expected": "June 2027",
+      "online": "only",
+      "country": "ONLINE",
+      "region": "Online",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://startplaying.games/event/onyx-path-virtual-game-convention-2026",
+      "source": "Con's own page (StartPlaying.Games)",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "orcacon",
+      "url": "https://basecon.io/cons/orcacon",
+      "name": "OrcaCon",
+      "edition": "2028",
+      "title": "OrcaCon 2028",
+      "status": "expected",
+      "expected": "2028",
+      "city": "Everett",
+      "country": "US",
+      "state": "WA",
+      "region": "West",
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://www.orcacon.org/",
+      "tickets_url": "https://www.orcacon.org/registration-info/",
+      "hotel_url": "https://www.orcacon.org/hotel-info/",
+      "source": "OrcaCon official site",
+      "last_checked": "2026-11-25"
+    },
+    {
+      "slug": "roll20con",
+      "url": "https://basecon.io/cons/roll20con",
+      "name": "Roll20Con",
+      "edition": "2027",
+      "title": "Roll20Con 2027",
+      "status": "expected",
+      "expected": "September 2027",
+      "online": "only",
+      "country": "ONLINE",
+      "region": "Online",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://con.roll20.net/",
+      "source": "Roll20's blog",
+      "last_checked": "2026-11-03"
+    },
+    {
+      "slug": "tfest",
+      "url": "https://basecon.io/cons/tfest",
+      "name": "TFest",
+      "edition": "2027",
+      "title": "TFest 2027",
+      "status": "expected",
+      "expected": "August 2027",
+      "city": "Pflugerville",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.tfesttexas.com/",
+      "hotel_url": "https://www.marriott.com/en-us/hotels/auspf-courtyard-austin-pflugerville-and-pflugerville-conference-center/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "run_a_game_url": "https://www.tfesttexas.com/host-a-game",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "the-summoning",
+      "url": "https://basecon.io/cons/the-summoning",
+      "name": "The Summoning",
+      "edition": "2027",
+      "title": "The Summoning 2027",
+      "status": "expected",
+      "expected": "July 2027",
+      "city": "Windsor",
+      "country": "CA",
+      "state": "ON",
+      "region": "Canada",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://answerthesummoning.com/",
+      "tickets_url": "https://answerthesummoning.com/tickets",
+      "schedule_url": "https://answerthesummoning.com/events",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "u-con",
+      "url": "https://basecon.io/cons/u-con",
+      "name": "U-Con",
+      "edition": "2027",
+      "title": "U-Con 2027",
+      "status": "expected",
+      "expected": "November 2027",
+      "city": "Ypsilanti",
+      "country": "US",
+      "state": "MI",
+      "region": "Midwest",
+      "games": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://www.ucon-gaming.org/",
+      "tickets_url": "https://www.ucon-gaming.org/convention-details/",
+      "schedule_url": "https://www.ucon-gaming.org/program/",
+      "hotel_url": "https://www.ucon-gaming.org/venue/",
+      "run_a_game_url": "https://www.ucon-gaming.org/participate/gamemasters/",
+      "source": "U-Con official site",
+      "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "venger-con",
+      "url": "https://basecon.io/cons/venger-con",
+      "name": "Venger Con",
+      "edition": "2027",
+      "title": "Venger Con 2027",
+      "status": "expected",
+      "expected": "June 2027",
+      "city": "Madison",
+      "country": "US",
+      "state": "WI",
+      "region": "Midwest",
+      "games": [
+        "rpg"
+      ],
+      "games_included": [
+        "rpg"
+      ],
+      "official_site": "https://vengersatanis.blogspot.com/",
+      "run_a_game_url": "https://vengersatanis.blogspot.com/search/label/paid%20GM",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    },
+    {
+      "slug": "wpg-rpg-con",
+      "url": "https://basecon.io/cons/wpg-rpg-con",
+      "name": "WPG RPG Con",
+      "edition": "2027",
+      "title": "WPG RPG Con 2027",
+      "status": "expected",
+      "expected": "May 2027",
+      "city": "Winnipeg",
+      "country": "CA",
+      "state": "MB",
+      "region": "Canada",
+      "games": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "minis"
+      ],
+      "official_site": "http://wpgrpgcon.com/",
+      "tickets_url": "http://wpgrpgcon.com/wpg-rpg-con-badges.html",
+      "schedule_url": "http://wpgrpgcon.com/wpg-rpg-con-events.html",
+      "source": "Con's own site",
+      "last_checked": "2026-11-08"
+    }
+  ]
+}

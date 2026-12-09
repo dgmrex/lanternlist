@@ -1,0 +1,29 @@
+{
+  "note": "Only dates stated on a public source page belong here. Do not guess. verified is true only after that page is checked. The update script never writes this file.",
+  "deadlines": [
+    {
+      "con_id": "gen-con",
+      "type": "gm_submission",
+      "label": "GM early event submission opens",
+      "date": "2027-01-10",
+      "source_url": "https://www.gencon.com/host/eo-gm",
+      "verified": true
+    },
+    {
+      "con_id": "gen-con",
+      "type": "event_registration",
+      "label": "Event registration opens",
+      "date": "2027-05-23",
+      "source_url": "https://www.gencon.com/host/eo-gm",
+      "verified": true
+    },
+    {
+      "con_id": "gary-con",
+      "type": "badge_registration",
+      "label": "Badge registration opened",
+      "date": "2026-07-11",
+      "source_url": "https://www.garycon.com/gary-con-xix-2027-important-dates-badge-registration/",
+      "verified": true
+    }
+  ]
+}
