@@ -72,4 +72,20 @@ const unfolded = folded.replace(/\r\n[ \t]/g, "");
 assert.match(unfolded, /SUMMARY:Aärdcon\\, friends/);
 assert.match(unfolded, /DESCRIPTION:Confirm this date\./);
 
+const reminded = buildCalendar([
+  {
+    uid: "lanternlist-reminder@lanternlist.local",
+    summary: "Gen Con 2027: Event registration opens",
+    start: "2027-05-23",
+    end: "2027-05-24",
+    alarms: [7, 1],
+  },
+]);
+assert.match(reminded, /TRIGGER:-P7D/);
+assert.match(reminded, /TRIGGER:-P1D/);
+assert.equal(reminded.match(/BEGIN:VALARM/g).length, 2);
+for (const line of reminded.split("\r\n").filter(Boolean)) {
+  assert.ok(new TextEncoder().encode(line).length <= 75, line);
+}
+
 console.log("ics tests ok");
