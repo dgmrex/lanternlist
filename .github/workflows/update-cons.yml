@@ -1,0 +1,41 @@
+name: Update convention data
+
+on:
+  schedule:
+    # Once a day. Basecon asks callers to fetch only a few times a day.
+    - cron: "20 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-cons
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh Basecon data
+        run: python3 scripts/update.py
+
+      - name: Commit data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cons.json
+          if git diff --cached --quiet; then
+            echo "No convention changes to commit."
+          else
+            git commit -m "Update upcoming RPG conventions from Basecon"
+            git push
+          fi
