@@ -63,6 +63,11 @@ function validEmail(value) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value || "");
 }
 
+function planNumber(value, fallback) {
+  const number = value === "" || value == null || typeof value === "boolean" ? NaN : Number(value);
+  return Number.isFinite(number) ? number : fallback;
+}
+
 function money(amount) {
   return (Number.isFinite(amount) ? amount : 0).toLocaleString("en-US", { style: "currency", currency: "USD" });
 }
@@ -99,7 +104,8 @@ function placeLine(con) {
 
 function whenLine(con) {
   if (parseISODate(con.starts)) {
-    return parseISODate(con.ends) ? formatRange(con.starts, con.ends) : formatFull(con.starts);
+    const text = parseISODate(con.ends) ? formatRange(con.starts, con.ends) : formatFull(con.starts);
+    return con.status === "listed" || con.status === "conflict" ? `${text} (not confirmed)` : text;
   }
   if (con.expected) return `Usually ${con.expected}`;
   return "Dates not announced";
@@ -239,9 +245,9 @@ function currentMiles(con) {
 }
 
 function readCost(con) {
-  const party = Math.max(1, numberValue("party-size", 1));
+  const party = Math.max(1, Math.floor(numberValue("party-size", 1)));
   const badge = Math.max(0, numberValue("badge-price", 0));
-  const nights = Math.max(0, numberValue("nights", 0));
+  const nights = Math.max(0, Math.round(numberValue("nights", 0)));
   const hotel = Math.max(0, numberValue("hotel-rate", 0));
   const food = Math.max(0, numberValue("food", 0));
   const mpg = Math.max(1, numberValue("mpg", 25));
@@ -280,8 +286,9 @@ function planFromForm(con) {
   };
   if (origin) {
     plan.label = cityLabel(origin);
-    plan.lat = origin.lat;
-    plan.lon = origin.lon;
+    // A GPS fix is rounded to about 7 miles so a shared link never shows an exact spot.
+    plan.lat = origin.gps ? Math.round(origin.lat * 10) / 10 : origin.lat;
+    plan.lon = origin.gps ? Math.round(origin.lon * 10) / 10 : origin.lon;
   }
   return plan;
 }
@@ -294,7 +301,7 @@ function paintCost(con) {
     cost.gasShare == null
       ? "Gas share — pick a city on the home page"
       : `Gas share ${money(cost.gasShare)} (${Math.round(cost.oneWay)} miles one way, round trip ÷ ${cost.party})`,
-    `Food ${money(cost.foodEach)} (${money(numberValue("food", 0))} × ${cost.days} days)`,
+    `Food ${money(cost.foodEach)} (${money(Math.max(0, numberValue("food", 0)))} × ${cost.days} days)`,
   ];
   document.getElementById("cost-lines").textContent = lines.join("\n");
   document.getElementById("cost-total").textContent = money(cost.total);
@@ -372,14 +379,23 @@ function renderHome() {
   for (const con of list) {
     if (!featuredSet.has(con.slug)) parts.push(homeCard(con));
   }
-  if (!list.length) parts.push('<p class="empty">No cons in that radius. Try Anywhere, or another city.</p>');
+  if (!list.length) {
+    const searching = norm(document.getElementById("q").value) !== "";
+    parts.push(searching && (!origin || radius === "any")
+      ? '<p class="empty">No con matches that name. Try fewer letters.</p>'
+      : '<p class="empty">No cons match. Try Anywhere, a longer distance, or a shorter name.</p>');
+  }
   document.getElementById("con-list").innerHTML = parts.join("");
   const noun = list.length === 1 ? "con" : "cons";
-  const where = origin ? ` near ${cityLabel(origin)}` : "";
+  const where = origin ? ` near ${cityLabel(origin).replace(/^near /i, "")}` : "";
   const range = origin && radius !== "any" ? ` within ${radius} miles` : "";
   document.getElementById("result-count").textContent = `${list.length} ${noun}${where}${range}`;
   document.getElementById("stat-cons").textContent = String(cons.length);
   document.getElementById("stat-deadlines").textContent = String(datedDeadlines().length);
+  paintSaved();
+}
+
+function paintSaved() {
   document.getElementById("stat-saved").textContent = String(saved.length);
   document.getElementById("saved-count").textContent = String(saved.length);
   const savedHost = document.getElementById("saved-list");
@@ -401,18 +417,22 @@ function dateRow(row) {
     </li>`;
   }
   const days = daysBetween(todayDate(), parseISODate(row.date));
+  const remind = days >= 0
+    ? `<button type="button" data-remind="${esc(`${row.con_id}|${row.type}|${row.date}`)}">Add reminders</button>`
+    : "";
   return `<li class="date-row">
     <p><strong>${esc(row.label)}</strong></p>
     <p><time datetime="${esc(row.date)}">${esc(formatFull(row.date))}</time> · ${esc(countdownPhrase(days))}</p>
     <div class="links">
       ${extLink(row.source_url, "Source")}
-      <button type="button" data-remind="${esc(`${row.con_id}|${row.type}|${row.date}`)}">Add reminders</button>
+      ${remind}
     </div>
   </li>`;
 }
 
 function renderDetail(slug, plan) {
   const con = consBySlug.get(slug);
+  paintSaved();
   const host = document.getElementById("detail");
   if (!con) {
     host.hidden = false;
@@ -442,13 +462,13 @@ function renderDetail(slug, plan) {
   const away = daysAway(con);
   const miles = distanceTo(con);
   const checks = plan ? checksFrom(plan) : emptyChecks();
-  const party = plan && Number(plan.party) > 0 ? Number(plan.party) : 4;
-  const badgePrice = plan && plan.badge != null ? plan.badge : (badge ? badge.price : "");
-  const nights = plan && plan.nights != null ? plan.nights : nightsFor(con);
-  const hotelRate = plan && plan.hotel != null ? plan.hotel : (hotel ? hotel.rate : "");
-  const food = plan && plan.food != null ? plan.food : 40;
-  const mpg = plan && plan.mpg != null ? plan.mpg : 25;
-  const gas = plan && plan.gas != null ? plan.gas : 3.5;
+  const party = plan && planNumber(plan.party, 0) > 0 ? planNumber(plan.party, 4) : 4;
+  const badgePrice = planNumber(plan && plan.badge, badge ? badge.price : "");
+  const nights = planNumber(plan && plan.nights, nightsFor(con));
+  const hotelRate = planNumber(plan && plan.hotel, hotel ? hotel.rate : "");
+  const food = planNumber(plan && plan.food, 40);
+  const mpg = planNumber(plan && plan.mpg, 25);
+  const gas = planNumber(plan && plan.gas, 3.5);
   host.hidden = false;
   document.getElementById("results").hidden = true;
   host.innerHTML = `<div class="wrap">
@@ -468,6 +488,7 @@ function renderDetail(slug, plan) {
       <button type="button" class="btn btn-pine" id="remind-all">Add reminders to my calendar</button>
       <button type="button" class="btn btn-line ${saved.includes(slug) ? "is-on" : ""}" data-save="${esc(slug)}">${saved.includes(slug) ? "Saved" : "Save"}</button>
     </div>
+    <p id="remind-status" class="status" role="status"></p>
     <h3 class="section-label">Key dates</h3>
     <p class="lede">A date appears here only when the con's site states it. Anything else stays blank.</p>
     ${keyHtml}
@@ -546,10 +567,17 @@ function renderDetail(slug, plan) {
     const conEvent = buildConEvent(con, true);
     if (conEvent) events.push(conEvent);
     for (const row of deadlinesFor(slug)) {
+      if (!parseISODate(row.date) || daysBetween(todayDate(), parseISODate(row.date)) < 0) continue;
       const event = buildDeadlineEvent(row, true);
       if (event) events.push(event);
     }
+    const status = document.getElementById("remind-status");
+    if (!events.length) {
+      status.textContent = "No dates to add yet. Nothing has been announced for this con.";
+      return;
+    }
     downloadIcs(`lanternlist-${fileSlug(slug)}-reminders.ics`, events);
+    status.textContent = `Calendar file saved with ${events.length} ${events.length === 1 ? "date" : "dates"}. Open it to add them.`;
   });
   if (prefersReduced()) host.scrollIntoView();
   else host.scrollIntoView({ behavior: "smooth" });
@@ -600,6 +628,12 @@ function moveMenu(step) {
   active.scrollIntoView({ block: "nearest" });
 }
 
+function showResults() {
+  const results = document.getElementById("results");
+  if (prefersReduced()) results.scrollIntoView();
+  else results.scrollIntoView({ behavior: "smooth" });
+}
+
 function chooseCity(city) {
   origin = { ...city, label: `${city.n}, ${city.a}` };
   const input = document.getElementById("city");
@@ -608,15 +642,22 @@ function chooseCity(city) {
   document.getElementById("place-status").textContent = `Sorting cons by distance from ${origin.label}.`;
   if (location.hash) history.pushState(null, "", `${location.pathname}${location.search}`);
   renderHome();
+  showResults();
 }
 
 function route() {
   const hash = location.hash;
   if (hash.startsWith("#party=")) {
-    const plan = decodeParty(decodeURIComponent(hash.slice("#party=".length)));
+    let token = hash.slice("#party=".length);
+    try { token = decodeURIComponent(token); } catch { /* a broken link falls back to the list */ }
+    const plan = decodeParty(token);
     if (plan && consBySlug.has(plan.con)) {
-      if (plan.lat != null && plan.lon != null) {
-        origin = { lat: Number(plan.lat), lon: Number(plan.lon), label: plan.label || "Shared starting point", n: plan.label || "Shared start", a: "" };
+      const lat = planNumber(plan.lat, null);
+      const lon = planNumber(plan.lon, null);
+      if (lat != null && lon != null) {
+        const label = typeof plan.label === "string" && plan.label ? plan.label : "Shared starting point";
+        origin = { lat, lon, label, n: label, a: "" };
+        document.getElementById("city").value = label;
       }
       sharedVisit = true;
       renderDetail(plan.con, plan);
@@ -644,6 +685,9 @@ function setupMoney() {
     });
   }
   const form = document.getElementById("contact-form");
+  form.addEventListener("submit", (event) => {
+    if (!validEmail(FORM_EMAIL)) event.preventDefault();
+  });
   if (validEmail(FORM_EMAIL)) {
     form.action = `https://formsubmit.co/${encodeURIComponent(FORM_EMAIL)}`;
     document.getElementById("contact-submit").disabled = false;
@@ -661,9 +705,16 @@ function reminderRow(key) {
 function bind() {
   const input = document.getElementById("city");
   input.addEventListener("input", () => {
+    const hadOrigin = origin !== null;
     origin = null;
-    document.getElementById("place-status").textContent = "";
-    openMenu(searchCities(cities, input.value));
+    const status = document.getElementById("place-status");
+    status.textContent = "";
+    const matches = searchCities(cities, input.value);
+    openMenu(matches);
+    if (!matches.length && norm(input.value).length >= 2) {
+      status.textContent = "No US or Canadian city matches that. Try the nearest bigger city.";
+    }
+    if (hadOrigin && document.getElementById("detail").hidden) renderHome();
   });
   input.addEventListener("keydown", (event) => {
     if (event.key === "ArrowDown") {
@@ -703,6 +754,7 @@ function bind() {
         n: nearest ? nearest.city.n : "Your location",
         a: nearest ? nearest.city.a : "",
         label: nearest ? `Near ${nearest.city.n}, ${nearest.city.a}` : "Your location",
+        gps: true,
       };
       input.value = origin.label;
       closeMenu();
@@ -711,6 +763,7 @@ function bind() {
         : "Using your location.";
       if (location.hash) history.pushState(null, "", `${location.pathname}${location.search}`);
       renderHome();
+      showResults();
     }, () => {
       status.textContent = "Location permission was blocked. Type a city instead.";
     }, { enableHighAccuracy: false, timeout: 8000 });
@@ -722,6 +775,10 @@ function bind() {
     document.querySelectorAll("[data-radius]").forEach((item) => {
       item.setAttribute("aria-pressed", item === button ? "true" : "false");
     });
+    if (!origin && radius !== "any") {
+      document.getElementById("place-status").textContent = "Pick a city first, then the distance will filter the list.";
+    }
+    if (location.hash) history.pushState(null, "", `${location.pathname}${location.search}`);
     renderHome();
   });
   document.getElementById("q").addEventListener("input", renderHome);
@@ -731,8 +788,16 @@ function bind() {
       const slug = save.dataset.save;
       saved = saved.includes(slug) ? saved.filter((item) => item !== slug) : [...saved, slug];
       writeStored();
-      if (document.getElementById("detail").hidden) renderHome();
-      else route();
+      if (document.getElementById("detail").hidden) {
+        renderHome();
+      } else {
+        document.querySelectorAll("[data-save]").forEach((button) => {
+          const on = saved.includes(button.dataset.save);
+          button.textContent = on ? "Saved" : "Save";
+          button.classList.toggle("is-on", on);
+        });
+        paintSaved();
+      }
       return;
     }
     const remind = event.target.closest("[data-remind]");
@@ -743,7 +808,12 @@ function bind() {
       return;
     }
     const pay = event.target.closest(".js-pay");
-    if (pay && !isHttp(PAYMENT_LINK)) event.preventDefault();
+    if (pay && !isHttp(PAYMENT_LINK)) {
+      event.preventDefault();
+      const note = document.getElementById("pay-note");
+      note.hidden = false;
+      note.scrollIntoView({ block: "center" });
+    }
   });
   window.addEventListener("hashchange", route);
 }
