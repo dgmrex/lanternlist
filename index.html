@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanternlist — D&amp;D and tabletop RPG convention deadlines</title>
+  <meta name="description" content="Every D&amp;D and tabletop RPG con, and every badge, hotel and sign-up deadline, in one list.">
+  <meta name="theme-color" content="#12352f">
+  <meta property="og:title" content="Lanternlist">
+  <meta property="og:description" content="Every D&amp;D and tabletop RPG con, and every badge, hotel and sign-up deadline, in one list.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dgmrex.github.io/lanternlist/">
+  <meta property="og:image" content="https://dgmrex.github.io/lanternlist/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lanternlist, a planner for tabletop RPG conventions and deadlines">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lanternlist">
+  <meta name="twitter:description" content="Every D&amp;D and tabletop RPG con, and every badge, hotel and sign-up deadline, in one list.">
+  <meta name="twitter:image" content="https://dgmrex.github.io/lanternlist/assets/og.png">
+  <meta name="twitter:image:alt" content="Lanternlist, a planner for tabletop RPG conventions and deadlines">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#deadlines">Skip to deadlines</a>
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#f0b429"/>
+        <polygon points="16,4 27,10 27,21 16,28 5,21 5,10" fill="#12352f"/>
+        <text x="16" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#f0b429">20</text>
+      </svg>
+      Lanternlist
+    </a>
+    <a class="mycons-link" href="#my-cons">My cons <span id="saved-count">0</span></a>
+  </header>
+  <p id="load-error" class="banner banner-warn" hidden></p>
+  <main id="main">
+    <noscript>
+      <p class="banner banner-warn">JavaScript is off, so the convention list cannot load. The data is in this site's data folder.</p>
+    </noscript>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">
+            <svg class="mini-die" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <polygon points="12,1 22,7 22,17 12,23 2,17 2,7" fill="#f0b429"/>
+            </svg>
+            Free tabletop RPG con planner
+          </p>
+          <div class="title-row">
+            <h1>Lanternlist</h1>
+            <svg class="d20-small" viewBox="0 0 200 220" aria-hidden="true">
+              <polygon points="100,8 188,58 188,158 100,208 12,158 12,58" fill="#f0b429"/>
+              <polygon points="100,32 164,68 164,148 100,184 36,148 36,68" fill="#12352f"/>
+              <text x="100" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="64" font-weight="700" fill="#f0b429">20</text>
+            </svg>
+          </div>
+          <div class="rule" aria-hidden="true"></div>
+          <p class="pips" aria-hidden="true"><span></span><span></span><span></span></p>
+          <p class="pitch">Every D&amp;D and tabletop RPG con, and every badge, hotel and sign-up deadline, in one list.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#deadlines">Deadlines coming up</a>
+            <a class="btn btn-ghost" href="#cons">Browse cons</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 200 220">
+            <polygon points="100,8 188,58 188,158 100,208 12,158 12,58" fill="#f0b429"/>
+            <polygon points="100,32 164,68 164,148 100,184 36,148 36,68" fill="#0c2420"/>
+            <text x="100" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="64" font-weight="700" fill="#f0b429">20</text>
+          </svg>
+        </div>
+        <dl class="stat-row">
+          <div><dt>Upcoming cons</dt><dd id="stat-cons">—</dd></div>
+          <div><dt>Sourced deadlines</dt><dd id="stat-deadlines">—</dd></div>
+          <div><dt>On your plan</dt><dd id="stat-saved">0</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="deadlines">
+      <div class="wrap">
+        <h2>Deadlines coming up</h2>
+        <p class="lede">Soonest first. A date is listed only when a public page states it, with a link to that page. If a badge, hotel, or sign-up date is missing, confirm it on the con's site.</p>
+        <div id="deadline-upcoming" class="deadline-grid"></div>
+        <h3 id="opened-heading" hidden>Already opened</h3>
+        <div id="deadline-past" class="deadline-grid" hidden></div>
+      </div>
+    </section>
+
+    <section class="section" id="my-cons">
+      <div class="wrap">
+        <h2 id="my-cons-heading" tabindex="-1">My cons</h2>
+        <p class="lede">Saved on this device. Share the plan link so a group opens the same cons. Add to calendar downloads an .ics file.</p>
+        <p id="plan-banner" class="banner" hidden>This is a shared plan. The list saved on this device stays as it was until you keep this plan.</p>
+        <div class="share-box">
+          <div class="share-row">
+            <button type="button" id="share" class="btn btn-pine" disabled>Share plan</button>
+            <button type="button" id="save-plan" class="btn btn-gold" hidden>Keep this plan on this device</button>
+            <button type="button" id="download-plan" class="btn btn-line" disabled>Download plan (.ics)</button>
+          </div>
+          <label>
+            <span>Plan link</span>
+            <input id="plan-url" type="text" readonly spellcheck="false">
+          </label>
+          <p id="share-status" class="status" role="status"></p>
+        </div>
+        <div id="my-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="cons">
+      <div class="wrap">
+        <h2 id="cons-heading">Conventions</h2>
+        <p class="lede">Upcoming cons whose listing includes role-playing games. Month is the start month. Dates marked “usually” are not announced yet.</p>
+        <div class="filters">
+          <label class="span-3">
+            <span>Search</span>
+            <input id="q" type="search" placeholder="Name or city" autocomplete="off" enterkeyhint="search">
+          </label>
+          <label>
+            <span>Month</span>
+            <select id="month"><option value="">All months</option></select>
+          </label>
+          <label>
+            <span>Country</span>
+            <select id="country"><option value="">All countries</option></select>
+          </label>
+          <label>
+            <span>Region</span>
+            <select id="region"><option value="">All regions</option></select>
+          </label>
+          <label>
+            <span>State or province</span>
+            <select id="state"><option value="">All states and provinces</option></select>
+          </label>
+          <label>
+            <span>In person or online</span>
+            <select id="format">
+              <option value="">All formats</option>
+              <option value="in-person">In person</option>
+              <option value="online">Online only</option>
+              <option value="hybrid">In person and online</option>
+            </select>
+          </label>
+          <div class="filter-actions">
+            <button type="button" class="btn btn-line" data-clear disabled>Clear filters</button>
+          </div>
+        </div>
+        <p id="result-count" class="result-count" aria-live="polite">Loading conventions…</p>
+        <div id="con-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="feature">
+      <div class="wrap feature-grid">
+        <div>
+          <h2>Get your con or game featured</h2>
+          <p class="lede">The spot at the top of the list is paid, and it is labeled Featured. It is separate from the convention data.</p>
+          <a class="btn btn-gold js-pay" href="#">Feature my con or game</a>
+          <p id="pay-note" class="note">Payments are not turned on yet. Add a Stripe Payment Link as PAYMENT_LINK in js/config.js.</p>
+        </div>
+        <form id="contact-form" action="#" method="POST" accept-charset="UTF-8">
+          <h3>Send a note</h3>
+          <p id="contact-note" class="note">This form sends mail only after FORM_EMAIL is set in js/config.js.</p>
+          <label>
+            <span>Your name</span>
+            <input name="name" type="text" autocomplete="name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" required placeholder="The con or game you want featured."></textarea>
+          </label>
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+          </p>
+          <input type="hidden" name="_subject" value="Lanternlist feature request">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" id="contact-next" name="_next" value="">
+          <button type="submit" id="contact-submit" class="btn btn-pine" disabled>Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><a href="https://basecon.io">Convention data from Basecon</a>. Dates should be confirmed on each con's site.</p>
+      <p>Lanternlist lists a deadline only when a public page states the date.</p>
+    </div>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+  <!-- GoatCounter: paste your counter script here, then remove the comment markers.
+  <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  -->
+</body>
+</html>
