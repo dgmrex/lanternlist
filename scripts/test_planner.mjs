@@ -21,6 +21,23 @@ assert.equal(found.length, 2);
 assert.equal(found[1].a, "AL");
 assert.equal(searchCities(cities, "m").length, 0);
 
+const more = [
+  { n: "New York City", a: "NY", c: "US", lat: 40.71, lon: -74.0, p: 8800000 },
+  { n: "Austin", a: "TX", c: "US", lat: 30.27, lon: -97.74, p: 960000 },
+  { n: "Chicago", a: "IL", c: "US", lat: 41.88, lon: -87.63, p: 2700000 },
+  { n: "Indianapolis", a: "IN", c: "US", lat: 39.77, lon: -86.16, p: 880000 },
+  { n: "Kansas City", a: "MO", c: "US", lat: 39.1, lon: -94.58, p: 510000 },
+  { n: "Kansas City", a: "KS", c: "US", lat: 39.11, lon: -94.63, p: 150000 },
+];
+assert.equal(searchCities(more, "nyc")[0].n, "New York City");
+assert.equal(searchCities(more, "Indy")[0].n, "Indianapolis");
+assert.equal(searchCities(more, "austin texas")[0].n, "Austin");
+assert.equal(searchCities(more, "kansas city kansas")[0].a, "KS");
+assert.equal(searchCities(more, "new york")[0].n, "New York City");
+assert.equal(searchCities(more, "chcago")[0].n, "Chicago");
+assert.equal(searchCities(more, "chicgao")[0].n, "Chicago");
+assert.equal(searchCities(more, "zzzzzz").length, 0);
+
 const plan = {
   con: "gen-con",
   party: 4,
