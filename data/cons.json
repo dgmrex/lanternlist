@@ -1,11 +1,11 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-09T02:12:10.219Z",
+  "source_generated": "2026-12-12T04:20:37.836Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-09",
-  "generated": "2026-12-09T02:48:15Z",
-  "count": 141,
+  "as_of": "2026-12-12",
+  "generated": "2026-12-12T04:20:38Z",
+  "count": 166,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
     "listed": "Dates come from a public listing; not yet confirmed with the con.",
@@ -87,6 +87,132 @@
       "tickets_url": "https://norikon.org/registration",
       "source": "Official site",
       "last_checked": "2026-12-07"
+    },
+    {
+      "slug": "ichibancon",
+      "url": "https://basecon.io/cons/ichibancon",
+      "name": "Ichibancon",
+      "edition": "2027",
+      "title": "Ichibancon 2027",
+      "starts": "2027-01-07",
+      "ends": "2027-01-10",
+      "status": "verified",
+      "city": "Concord",
+      "country": "US",
+      "state": "NC",
+      "region": "South",
+      "games": [
+        "anime",
+        "cosplay",
+        "rpg"
+      ],
+      "games_included": [
+        "anime",
+        "cosplay",
+        "rpg"
+      ],
+      "official_site": "https://ichibancon.com/",
+      "tickets_url": "https://ichibancon.com/admission/",
+      "source": "Official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "fan-expo-new-orleans",
+      "url": "https://basecon.io/cons/fan-expo-new-orleans",
+      "name": "FAN EXPO New Orleans",
+      "edition": "2027",
+      "title": "FAN EXPO New Orleans 2027",
+      "starts": "2027-01-08",
+      "ends": "2027-01-10",
+      "status": "verified",
+      "city": "New Orleans",
+      "country": "US",
+      "state": "LA",
+      "region": "South",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "card",
+        "rpg"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "card",
+        "rpg"
+      ],
+      "official_site": "https://fanexpohq.com/fanexponeworleans/",
+      "tickets_url": "https://fanexpohq.com/fanexponeworleans/buy-tickets/",
+      "source": "Official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "galaxycon-raleigh-2027",
+      "url": "https://basecon.io/cons/galaxycon-raleigh-2027",
+      "name": "GalaxyCon Raleigh",
+      "edition": "Winter 2027",
+      "title": "GalaxyCon Raleigh Winter 2027",
+      "starts": "2027-01-08",
+      "ends": "2027-01-10",
+      "status": "verified",
+      "city": "Raleigh",
+      "country": "US",
+      "state": "NC",
+      "region": "South",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://galaxycon.com/pages/galaxycon-raleigh-winter-edition",
+      "tickets_url": "https://www.eventeny.com/events/ticket/?id=28915",
+      "source": "Official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "ikkicon",
+      "url": "https://basecon.io/cons/ikkicon",
+      "name": "IKKiCON",
+      "edition": "2027",
+      "title": "IKKiCON 2027",
+      "starts": "2027-01-08",
+      "ends": "2027-01-10",
+      "status": "verified",
+      "city": "Round Rock",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games_included": [
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "minis",
+        "comics",
+        "video"
+      ],
+      "official_site": "https://www.ikkicon.com/",
+      "tickets_url": "https://www.ikkicon.com/tickets",
+      "source": "Official site",
+      "last_checked": "2026-11-29"
     },
     {
       "slug": "winter-wggcon",
@@ -212,7 +338,8 @@
         "scifi",
         "rpg",
         "board",
-        "card"
+        "card",
+        "cosplay"
       ],
       "official_site": "https://www.marscon.net/",
       "tickets_url": "https://www.marscon.net/wp/pre-reg/",
@@ -243,6 +370,69 @@
       "official_site": "https://scarabcon.com/",
       "source": "UpcomingCons gaming list",
       "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "saltcon-bryce",
+      "url": "https://basecon.io/cons/saltcon-bryce",
+      "name": "SaltCON Bryce",
+      "edition": "2027",
+      "title": "SaltCON Bryce 2027",
+      "starts": "2027-01-15",
+      "ends": "2027-01-17",
+      "status": "verified",
+      "city": "Bryce Canyon",
+      "country": "US",
+      "state": "UT",
+      "region": "West",
+      "games": [
+        "board",
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "board",
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.saltcon.com/",
+      "schedule_url": "https://saltcon.com/",
+      "hotel_url": "https://saltcon.com/dates-and-venue/",
+      "source": "SaltCON official site",
+      "last_checked": "2026-11-29"
+    },
+    {
+      "slug": "saltcon-bryce-twice",
+      "url": "https://basecon.io/cons/saltcon-bryce-twice",
+      "name": "SaltCON Bryce Twice",
+      "edition": "2027",
+      "title": "SaltCON Bryce Twice 2027",
+      "starts": "2027-01-22",
+      "ends": "2027-01-24",
+      "status": "verified",
+      "city": "Bryce Canyon",
+      "country": "US",
+      "state": "UT",
+      "region": "West",
+      "games": [
+        "board",
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "board",
+        "rpg",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.saltcon.com/",
+      "tickets_url": "https://saltcon.com/saltcon-bryce-twice/",
+      "schedule_url": "https://saltcon.com/",
+      "hotel_url": "https://saltcon.com/dates-and-venue/",
+      "source": "SaltCON official site",
+      "last_checked": "2026-11-29"
     },
     {
       "slug": "vermincon",
@@ -346,6 +536,36 @@
       "last_checked": "2026-11-29"
     },
     {
+      "slug": "setsucon",
+      "url": "https://basecon.io/cons/setsucon",
+      "name": "Setsucon",
+      "edition": "2027",
+      "title": "Setsucon 2027",
+      "starts": "2027-01-29",
+      "ends": "2027-01-31",
+      "status": "verified",
+      "city": "Altoona",
+      "country": "US",
+      "state": "PA",
+      "region": "Northeast",
+      "games": [
+        "anime",
+        "cosplay",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "anime",
+        "cosplay",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://setsucon.com/",
+      "tickets_url": "https://setsucon.com/registration/",
+      "source": "Official site",
+      "last_checked": "2026-11-29"
+    },
+    {
       "slug": "winter-war",
       "url": "https://basecon.io/cons/winter-war",
       "name": "Winter War",
@@ -360,7 +580,8 @@
       "region": "Midwest",
       "games_included": [
         "rpg",
-        "board"
+        "board",
+        "minis"
       ],
       "official_site": "https://www.winterwar.org/",
       "tickets_url": "https://www.winterwar.org/registration",
@@ -488,6 +709,31 @@
       "last_checked": "2026-11-26"
     },
     {
+      "slug": "running-gagg",
+      "url": "https://basecon.io/cons/running-gagg",
+      "name": "Running GAGG",
+      "edition": "2027",
+      "title": "Running GAGG 2027",
+      "starts": "2027-02-05",
+      "ends": "2027-02-07",
+      "status": "verified",
+      "city": "Geneseo",
+      "country": "US",
+      "state": "NY",
+      "region": "Northeast",
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://www.geneseo.edu/gagg/",
+      "tickets_url": "https://connect.geneseo.edu/portal/open_house_vNew",
+      "source": "SUNY Geneseo Running GAGG page",
+      "last_checked": "2026-11-08"
+    },
+    {
       "slug": "flintcon",
       "url": "https://basecon.io/cons/flintcon",
       "name": "FlintCon",
@@ -529,13 +775,15 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "video"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "video"
       ],
       "official_site": "https://www.conofthenorth.org/",
       "hotel_url": "https://www.conofthenorth.org/hotel",
@@ -666,7 +914,8 @@
       "games_included": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.totalcon.com/",
       "tickets_url": "https://www.totalcon.com/attend.php",
@@ -726,7 +975,8 @@
         "rpg",
         "board",
         "card",
-        "cosplay"
+        "cosplay",
+        "anime"
       ],
       "official_site": "https://www.wagamingexpo.com/",
       "hotel_url": "https://www.wagamingexpo.com/accessibility/",
@@ -831,7 +1081,8 @@
       "region": "Midwest",
       "games_included": [
         "rpg",
-        "board"
+        "board",
+        "card"
       ],
       "official_site": "https://mindbridge.org/event/gamicon-krypton/",
       "tickets_url": "https://mindbridge.org/by-laws/membership/",
@@ -853,10 +1104,12 @@
       "state": "IN",
       "region": "Midwest",
       "games": [
-        "rpg"
+        "rpg",
+        "minis"
       ],
       "games_included": [
-        "rpg"
+        "rpg",
+        "minis"
       ],
       "official_site": "https://orakshrine.org/index.php/events/orak-con",
       "schedule_url": "https://orakshrine.org/index.php/events/orak-con",
@@ -897,6 +1150,35 @@
       "last_checked": "2026-11-27"
     },
     {
+      "slug": "herdcon",
+      "url": "https://basecon.io/cons/herdcon",
+      "name": "HerdCon",
+      "edition": "2027",
+      "title": "HerdCon 2027",
+      "starts": "2027-03-05",
+      "ends": "2027-03-06",
+      "status": "verified",
+      "city": "Huntington",
+      "country": "US",
+      "state": "WV",
+      "region": "South",
+      "games": [
+        "comics",
+        "cosplay",
+        "anime",
+        "rpg"
+      ],
+      "games_included": [
+        "comics",
+        "cosplay",
+        "anime",
+        "rpg"
+      ],
+      "official_site": "https://www.marshall.edu/herdcon/",
+      "source": "Official site",
+      "last_checked": "2026-12-09"
+    },
+    {
       "slug": "princecon",
       "url": "https://basecon.io/cons/princecon",
       "name": "PrinceCon",
@@ -935,7 +1217,8 @@
       "games_included": [
         "board",
         "rpg",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.saltcon.com/",
       "tickets_url": "https://saltcon.com/spring",
@@ -1031,6 +1314,41 @@
       "last_checked": "2026-11-16"
     },
     {
+      "slug": "galaxycon-richmond",
+      "url": "https://basecon.io/cons/galaxycon-richmond",
+      "name": "GalaxyCon Richmond",
+      "edition": "2027",
+      "title": "GalaxyCon Richmond 2027",
+      "starts": "2027-03-18",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Richmond",
+      "country": "US",
+      "state": "VA",
+      "region": "South",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxyconrichmond.com/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
       "slug": "gamestorm",
       "url": "https://basecon.io/cons/gamestorm",
       "name": "GameStorm",
@@ -1065,10 +1383,12 @@
       "state": "WI",
       "region": "Midwest",
       "games": [
-        "rpg"
+        "rpg",
+        "cosplay"
       ],
       "games_included": [
-        "rpg"
+        "rpg",
+        "cosplay"
       ],
       "official_site": "https://www.garycon.com/",
       "tickets_url": "https://www.garycon.com/xix-badge-registration-copy/",
@@ -1093,7 +1413,8 @@
       "region": "South",
       "games_included": [
         "board",
-        "rpg"
+        "rpg",
+        "puzzles"
       ],
       "official_site": "https://www.tokencon.net/",
       "source": "TokenCon official site",
@@ -1197,13 +1518,15 @@
         "board",
         "card",
         "rpg",
-        "minis"
+        "minis",
+        "video"
       ],
       "games_included": [
         "board",
         "card",
         "rpg",
-        "minis"
+        "minis",
+        "video"
       ],
       "official_site": "https://ung.edu/student-engagement-leadership/nighthawks-gaming-convention.php",
       "source": "Official site",
@@ -1250,7 +1573,8 @@
       "games_included": [
         "rpg",
         "board",
-        "card"
+        "card",
+        "minis"
       ],
       "official_site": "https://sa.rochester.edu/simcon/",
       "source": "SIMCON official site",
@@ -1281,6 +1605,64 @@
       "last_checked": "2026-11-26"
     },
     {
+      "slug": "toronto-comicon",
+      "url": "https://basecon.io/cons/toronto-comicon",
+      "name": "Toronto Comicon",
+      "edition": "2027",
+      "title": "Toronto Comicon 2027",
+      "starts": "2027-03-19",
+      "ends": "2027-03-21",
+      "status": "verified",
+      "city": "Toronto",
+      "country": "CA",
+      "state": "ON",
+      "region": "Canada",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "rpg"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "rpg"
+      ],
+      "official_site": "https://fanexpohq.com/comicontoronto/",
+      "tickets_url": "https://fanexpohq.com/comicontoronto/buy-tickets/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "buckeye-game-fest",
+      "url": "https://basecon.io/cons/buckeye-game-fest",
+      "name": "Buckeye Game Fest",
+      "edition": "2027",
+      "title": "Buckeye Game Fest 2027",
+      "starts": "2027-03-25",
+      "ends": "2027-03-28",
+      "status": "verified",
+      "city": "Columbus",
+      "country": "US",
+      "state": "OH",
+      "region": "Midwest",
+      "games": [
+        "board",
+        "rpg"
+      ],
+      "games_included": [
+        "board",
+        "rpg"
+      ],
+      "official_site": "https://www.buckeyegamefest.com/",
+      "tickets_url": "https://www.buckeyegamefest.com/registration/",
+      "hotel_url": "https://www.buckeyegamefest.com/hotel/",
+      "run_a_game_url": "https://www.buckeyegamefest.com/events",
+      "source": "Board game conventions wiki (r/boardgames mirror)",
+      "last_checked": "2026-11-26"
+    },
+    {
       "slug": "long-island-tabletop-gaming-expo",
       "url": "https://basecon.io/cons/long-island-tabletop-gaming-expo",
       "name": "Long Island Tabletop Gaming Expo",
@@ -1296,7 +1678,8 @@
       "games_included": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.litabletop.com/",
       "hotel_url": "https://app.marriott.com/resview2?id=1792523088578&key=GRP&app=resvlink",
@@ -1342,10 +1725,16 @@
       "state": "CA",
       "region": "West",
       "games": [
-        "rpg"
+        "rpg",
+        "board",
+        "card",
+        "minis"
       ],
       "games_included": [
-        "rpg"
+        "rpg",
+        "board",
+        "card",
+        "minis"
       ],
       "official_site": "https://www.d20cruise.com/",
       "source": "UpcomingCons gaming list",
@@ -1392,11 +1781,13 @@
       "region": "Online",
       "games": [
         "rpg",
-        "board"
+        "board",
+        "video"
       ],
       "games_included": [
         "rpg",
-        "board"
+        "board",
+        "video"
       ],
       "official_site": "https://herefor.games/con/conline/",
       "run_a_game_url": "https://herefor.games/con/volunteers-and-rpg-gms/",
@@ -1419,12 +1810,41 @@
       "games_included": [
         "rpg",
         "board",
-        "card"
+        "card",
+        "minis"
       ],
       "official_site": "https://www.mankatocon.com/",
       "hotel_url": "https://www.mankatocon.com/hotels-travel",
       "run_a_game_url": "https://www.mankatocon.com/mankato-con-gm-policies",
       "source": "Twin Cities Geek 2026 Minnesota guide",
+      "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "mayhem-gaming-convention",
+      "url": "https://basecon.io/cons/mayhem-gaming-convention",
+      "name": "Mayhem Gaming Convention",
+      "edition": "2027",
+      "title": "Mayhem Gaming Convention 2027",
+      "starts": "2027-04-09",
+      "ends": "2027-04-11",
+      "status": "verified",
+      "city": "Lebanon",
+      "country": "US",
+      "state": "NH",
+      "region": "Northeast",
+      "games": [
+        "minis",
+        "rpg",
+        "board"
+      ],
+      "games_included": [
+        "minis",
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.mayhemconvention.com/",
+      "hotel_url": "https://www.mayhemconvention.com/lodging",
+      "source": "Mayhem Gaming Convention official site",
       "last_checked": "2026-11-26"
     },
     {
@@ -1443,7 +1863,8 @@
       "games_included": [
         "board",
         "rpg",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.goodtabletopgaming.com/gtgcon",
       "source": "Official site",
@@ -1491,13 +1912,15 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "comics"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "comics"
       ],
       "official_site": "https://www.hsvexpo.com/",
       "hotel_url": "https://www.hsvexpo.com/wheretostay",
@@ -1520,11 +1943,41 @@
       "games_included": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.marmaladedog.org/",
       "source": "Wikipedia, List of gaming conventions",
       "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "mepacon",
+      "url": "https://basecon.io/cons/mepacon",
+      "name": "Mepacon",
+      "edition": "52",
+      "title": "Mepacon 52",
+      "starts": "2027-04-16",
+      "ends": "2027-04-18",
+      "status": "verified",
+      "city": "Breinigsville",
+      "country": "US",
+      "state": "PA",
+      "region": "Northeast",
+      "games": [
+        "card",
+        "rpg",
+        "board"
+      ],
+      "games_included": [
+        "card",
+        "rpg",
+        "board"
+      ],
+      "official_site": "https://www.mepacon.com/",
+      "tickets_url": "https://www.mepacon.com/register",
+      "hotel_url": "https://www.mepacon.com/hotel",
+      "source": "Mepacon official site",
+      "last_checked": "2026-11-26"
     },
     {
       "slug": "carlito-con",
@@ -1590,7 +2043,8 @@
       "state": "IL",
       "region": "Midwest",
       "games_included": [
-        "rpg"
+        "rpg",
+        "minis"
       ],
       "official_site": "https://farmageddon137.com/",
       "source": "FanCons 2026 schedule",
@@ -1709,13 +2163,17 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay",
+        "video"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay",
+        "video"
       ],
       "official_site": "https://www.fallscon.net/",
       "tickets_url": "https://www.fallscon.net/badges",
@@ -1812,17 +2270,55 @@
       "games": [
         "rpg",
         "board",
-        "card"
+        "card",
+        "video"
       ],
       "games_included": [
         "rpg",
         "board",
-        "card"
+        "card",
+        "video"
       ],
       "official_site": "https://cheyennegamingconvention.com/",
       "schedule_url": "https://www.cheyennegamingconvention.com/not-available-yetcoming-soon",
       "source": "Con's own site",
       "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "galaxycon-oklahoma-city",
+      "url": "https://basecon.io/cons/galaxycon-oklahoma-city",
+      "name": "GalaxyCon Oklahoma City",
+      "edition": "2027",
+      "title": "GalaxyCon Oklahoma City 2027",
+      "starts": "2027-05-28",
+      "ends": "2027-05-30",
+      "status": "verified",
+      "city": "Oklahoma City",
+      "country": "US",
+      "state": "OK",
+      "region": "South",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxycon.com/pages/galaxycon-oklahoma-city",
+      "tickets_url": "https://www.eventeny.com/events/ticket/?id=29947",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
     },
     {
       "slug": "gamex-strategicon",
@@ -1875,11 +2371,84 @@
       "games_included": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.prairiecon.com/",
       "source": "Con's own site",
       "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "kawaii-kon",
+      "url": "https://basecon.io/cons/kawaii-kon",
+      "name": "Kawaii Kon",
+      "edition": "2027",
+      "title": "Kawaii Kon 2027",
+      "starts": "2027-05-29",
+      "ends": "2027-05-31",
+      "status": "verified",
+      "city": "Honolulu",
+      "country": "US",
+      "state": "HI",
+      "region": "West",
+      "games": [
+        "anime",
+        "rpg",
+        "card",
+        "minis",
+        "cosplay",
+        "video",
+        "comics"
+      ],
+      "games_included": [
+        "anime",
+        "rpg",
+        "card",
+        "minis",
+        "cosplay",
+        "video",
+        "comics"
+      ],
+      "official_site": "https://kawaiikon.com/",
+      "tickets_url": "https://www.eventeny.com/events/kawaii-kon-2027-28807/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "galaxycon-nashville",
+      "url": "https://basecon.io/cons/galaxycon-nashville",
+      "name": "GalaxyCon Nashville",
+      "edition": "2027",
+      "title": "GalaxyCon Nashville 2027",
+      "starts": "2027-06-04",
+      "ends": "2027-06-06",
+      "status": "verified",
+      "city": "Nashville",
+      "country": "US",
+      "state": "TN",
+      "region": "South",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxycon.com/pages/galaxycon-nashville",
+      "tickets_url": "https://www.eventeny.com/events/ticket/?id=31042",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
     },
     {
       "slug": "origins-game-fair",
@@ -1898,13 +2467,15 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "official_site": "https://www.originsgamefair.com/",
       "tickets_url": "https://www.originsgamefair.com/get-a-badge",
@@ -1951,11 +2522,21 @@
       "region": "South",
       "games": [
         "rpg",
-        "card"
+        "card",
+        "board",
+        "cosplay",
+        "video",
+        "comics",
+        "anime"
       ],
       "games_included": [
         "rpg",
-        "card"
+        "card",
+        "board",
+        "cosplay",
+        "video",
+        "comics",
+        "anime"
       ],
       "official_site": "https://omgcon.com/",
       "tickets_url": "https://omgcon.com/registration",
@@ -1980,7 +2561,8 @@
       "games_included": [
         "board",
         "rpg",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.saltcon.com/",
       "schedule_url": "https://saltcon.com/",
@@ -2027,12 +2609,16 @@
       "games": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "cosplay",
+        "comics"
       ],
       "games_included": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "cosplay",
+        "comics"
       ],
       "official_site": "https://yarmouthcon.com/",
       "source": "Con's own site",
@@ -2055,13 +2641,15 @@
         "scifi",
         "rpg",
         "board",
-        "cosplay"
+        "cosplay",
+        "card"
       ],
       "games_included": [
         "scifi",
         "rpg",
         "board",
-        "cosplay"
+        "cosplay",
+        "card"
       ],
       "official_site": "https://www.miscon.org/",
       "tickets_url": "https://www.miscon.org/registration/",
@@ -2086,13 +2674,17 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay",
+        "video"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay",
+        "video"
       ],
       "official_site": "https://gameconcanada.com/",
       "tickets_url": "https://gameconcanada.com/buy-tickets/",
@@ -2145,7 +2737,8 @@
       "region": "Canada",
       "games_included": [
         "rpg",
-        "board"
+        "board",
+        "minis"
       ],
       "official_site": "https://kingcon.ktabs.ca/",
       "tickets_url": "https://kingcon.ktabs.ca/cost/",
@@ -2203,7 +2796,8 @@
       "games_included": [
         "rpg",
         "board",
-        "card"
+        "card",
+        "video"
       ],
       "official_site": "https://www.southernfriedgamingexpo.com/",
       "source": "Southern-Fried Gaming Expo official site",
@@ -2267,6 +2861,42 @@
       "last_checked": "2026-11-26"
     },
     {
+      "slug": "galaxycon-raleigh",
+      "url": "https://basecon.io/cons/galaxycon-raleigh",
+      "name": "GalaxyCon Raleigh",
+      "edition": "2027",
+      "title": "GalaxyCon Raleigh 2027",
+      "starts": "2027-07-29",
+      "ends": "2027-08-01",
+      "status": "verified",
+      "city": "Raleigh",
+      "country": "US",
+      "state": "NC",
+      "region": "South",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxycon.com/pages/galaxycon-raleigh",
+      "tickets_url": "https://www.eventeny.com/events/ticket/?id=28915",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
       "slug": "gen-con",
       "url": "https://basecon.io/cons/gen-con",
       "name": "Gen Con",
@@ -2283,13 +2913,15 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "official_site": "https://www.gencon.com/",
       "tickets_url": "https://www.gencon.com/gen-con-indy/your_badge",
@@ -2324,6 +2956,42 @@
       "official_site": "https://www.hijinxcon.com/",
       "source": "HiJinx Con official site",
       "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "galaxycon-san-jose",
+      "url": "https://basecon.io/cons/galaxycon-san-jose",
+      "name": "GalaxyCon San Jose",
+      "edition": "2027",
+      "title": "GalaxyCon San Jose 2027",
+      "starts": "2027-08-20",
+      "ends": "2027-08-22",
+      "status": "verified",
+      "city": "San Jose",
+      "country": "US",
+      "state": "CA",
+      "region": "West",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxycon.com/pages/galaxycon-san-jose",
+      "tickets_url": "https://www.eventeny.com/events/ticket/?id=33382",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
     },
     {
       "slug": "osr-con",
@@ -2429,13 +3097,15 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "official_site": "https://www.grand-con.com/",
       "tickets_url": "https://www.grand-con.com/grandconregistration",
@@ -2460,7 +3130,8 @@
       "games_included": [
         "board",
         "rpg",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.saltcon.com/",
       "schedule_url": "https://saltcon.com/",
@@ -2488,6 +3159,41 @@
       "official_site": "https://www.westchestergaming.org/wggcon/",
       "source": "WGGCon official page",
       "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "galaxycon-des-moines",
+      "url": "https://basecon.io/cons/galaxycon-des-moines",
+      "name": "GalaxyCon Des Moines",
+      "edition": "2027",
+      "title": "GalaxyCon Des Moines 2027",
+      "starts": "2027-09-10",
+      "ends": "2027-09-12",
+      "status": "verified",
+      "city": "Des Moines",
+      "country": "US",
+      "state": "IA",
+      "region": "Midwest",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxycondesmoines.com/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
     },
     {
       "slug": "skalcon",
@@ -2528,11 +3234,48 @@
       "games_included": [
         "board",
         "rpg",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://www.goodtabletopgaming.com/gtgcon",
       "source": "Official site",
       "last_checked": "2026-12-07"
+    },
+    {
+      "slug": "galaxycon-philadelphia",
+      "url": "https://basecon.io/cons/galaxycon-philadelphia",
+      "name": "GalaxyCon Philadelphia",
+      "edition": "2027",
+      "title": "GalaxyCon Philadelphia 2027",
+      "starts": "2027-10-01",
+      "ends": "2027-10-03",
+      "status": "verified",
+      "city": "Oaks",
+      "country": "US",
+      "state": "PA",
+      "region": "Northeast",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxycon.com/pages/galaxycon-philadelphia",
+      "tickets_url": "https://www.eventeny.com/events/ticket/?id=34813",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
     },
     {
       "slug": "nuke-con",
@@ -2779,6 +3522,40 @@
       "last_checked": "2026-11-26"
     },
     {
+      "slug": "hal-con",
+      "url": "https://basecon.io/cons/hal-con",
+      "name": "Hal-Con",
+      "edition": "2027",
+      "title": "Hal-Con 2027",
+      "starts": "2027-11-05",
+      "ends": "2027-11-07",
+      "status": "verified",
+      "city": "Halifax",
+      "country": "CA",
+      "state": "NS",
+      "region": "Canada",
+      "games": [
+        "scifi",
+        "cosplay",
+        "rpg",
+        "board",
+        "minis",
+        "video"
+      ],
+      "games_included": [
+        "scifi",
+        "cosplay",
+        "rpg",
+        "board",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://hal-con.com/",
+      "tickets_url": "https://hal-con.com/tickets",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
       "slug": "lodge-con",
       "url": "https://basecon.io/cons/lodge-con",
       "name": "Lodge Con",
@@ -2869,6 +3646,77 @@
       "last_checked": "2026-11-27"
     },
     {
+      "slug": "anime-weekend-atlanta",
+      "url": "https://basecon.io/cons/anime-weekend-atlanta",
+      "name": "Anime Weekend Atlanta",
+      "edition": "2027",
+      "title": "Anime Weekend Atlanta 2027",
+      "starts": "2027-12-09",
+      "ends": "2027-12-12",
+      "status": "verified",
+      "city": "Atlanta",
+      "country": "US",
+      "state": "GA",
+      "region": "South",
+      "games": [
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "minis",
+        "video"
+      ],
+      "games_included": [
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "minis",
+        "video"
+      ],
+      "official_site": "https://awa-con.com/",
+      "tickets_url": "https://www.eventeny.com/events/awa-35604/",
+      "source": "Official site",
+      "last_checked": "2026-11-27"
+    },
+    {
+      "slug": "galaxycon-columbus",
+      "url": "https://basecon.io/cons/galaxycon-columbus",
+      "name": "GalaxyCon Columbus",
+      "edition": "2027",
+      "title": "GalaxyCon Columbus 2027",
+      "starts": "2027-12-10",
+      "ends": "2027-12-12",
+      "status": "verified",
+      "city": "Columbus",
+      "country": "US",
+      "state": "OH",
+      "region": "Midwest",
+      "games": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "board",
+        "card",
+        "rpg",
+        "video"
+      ],
+      "official_site": "https://galaxycon.com/pages/live-events",
+      "source": "Official site",
+      "last_checked": "2026-11-26"
+    },
+    {
       "slug": "adirondacon",
       "url": "https://basecon.io/cons/adirondacon",
       "name": "Adirondacon",
@@ -2909,7 +3757,8 @@
       "games_included": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "card"
       ],
       "official_site": "https://adventure-con.com/",
       "tickets_url": "https://adventure-con.com/pricing",
@@ -3045,12 +3894,14 @@
       "games": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "games_included": [
         "rpg",
         "board",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "official_site": "https://www.charcon.org/",
       "tickets_url": "https://www.charcon.org/#registration",
@@ -3116,7 +3967,8 @@
       "region": "West",
       "games_included": [
         "rpg",
-        "board"
+        "board",
+        "video"
       ],
       "official_site": "https://www.dragonflight.org/",
       "source": "Board game conventions wiki (r/boardgames mirror)",
@@ -3136,7 +3988,9 @@
       "region": "Canada",
       "games_included": [
         "rpg",
-        "board"
+        "board",
+        "minis",
+        "cosplay"
       ],
       "official_site": "https://enbicon.ca/",
       "tickets_url": "https://enbicon.ca/2026/09/03/get-your-badges-2/",
@@ -3173,6 +4027,31 @@
       "run_a_game_url": "https://www.euroquestcon.com/index.php/volunteer/gm-info/",
       "source": "Con's own site",
       "last_checked": "2026-11-23"
+    },
+    {
+      "slug": "fallcon",
+      "url": "https://basecon.io/cons/fallcon",
+      "name": "FallCon",
+      "edition": "2027",
+      "title": "FallCon 2027",
+      "status": "expected",
+      "expected": "August 2027",
+      "city": "Calgary",
+      "country": "CA",
+      "state": "AB",
+      "region": "Canada",
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://www.fallcon.com/",
+      "tickets_url": "https://www.fallcon.com/About/Badges",
+      "schedule_url": "https://www.fallcon.com/Events/OpenGaming",
+      "hotel_url": "https://www.fallcon.com/Location/WhereToStay",
+      "run_a_game_url": "https://www.fallcon.com/Events/HostedEvents",
+      "source": "Meeple Mountain convention guide",
+      "last_checked": "2026-11-08"
     },
     {
       "slug": "foco-boco",
@@ -3241,13 +4120,15 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "cosplay"
       ],
       "official_site": "https://elcharcodegrinb.com/grinbfest/",
       "source": "Con's own site",
@@ -3408,12 +4289,16 @@
       "state": "WI",
       "region": "Midwest",
       "games": [
+        "horror",
         "rpg",
-        "card"
+        "card",
+        "cosplay"
       ],
       "games_included": [
+        "horror",
         "rpg",
-        "card"
+        "card",
+        "cosplay"
       ],
       "official_site": "https://www.pathofthenecromancer.com/necrocon/",
       "tickets_url": "https://www.pathofthenecromancer.com/https:/www.pathofthenecromancer.com/official-store/necrocon-2026-ticket-early-bird/",
@@ -3556,13 +4441,15 @@
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "video"
       ],
       "games_included": [
         "rpg",
         "board",
         "card",
-        "minis"
+        "minis",
+        "video"
       ],
       "official_site": "https://answerthesummoning.com/",
       "tickets_url": "https://answerthesummoning.com/tickets",
