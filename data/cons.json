@@ -1,11 +1,11 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-12T04:20:37.836Z",
+  "source_generated": "2026-12-13T03:02:34.032Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-12",
-  "generated": "2026-12-12T04:20:38Z",
-  "count": 166,
+  "as_of": "2026-12-13",
+  "generated": "2026-12-13T03:02:34Z",
+  "count": 167,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
     "listed": "Dates come from a public listing; not yet confirmed with the con.",
@@ -1555,7 +1555,7 @@
       ],
       "official_site": "https://www.oklahomagamingcon.com/",
       "source": "Oklahoma Gaming Con official site",
-      "last_checked": "2026-11-27"
+      "last_checked": "2026-12-12"
     },
     {
       "slug": "simcon",
@@ -2099,6 +2099,30 @@
       "official_site": "https://megaxp.com.mx/",
       "source": "Con's own site",
       "last_checked": "2026-11-26"
+    },
+    {
+      "slug": "causeacon",
+      "url": "https://basecon.io/cons/causeacon",
+      "name": "Causeacon",
+      "edition": "2027",
+      "title": "Causeacon 2027",
+      "starts": "2027-04-30",
+      "ends": "2027-05-02",
+      "status": "verified",
+      "city": "Beckley",
+      "country": "US",
+      "state": "WV",
+      "region": "South",
+      "games_included": [
+        "comics",
+        "anime",
+        "cosplay",
+        "video",
+        "rpg"
+      ],
+      "official_site": "https://causeacon.com/",
+      "source": "Official site",
+      "last_checked": "2026-12-12"
     },
     {
       "slug": "davecon",
