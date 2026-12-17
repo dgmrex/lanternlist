@@ -1,10 +1,10 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-16T20:21:12.646Z",
+  "source_generated": "2026-12-17T17:15:22.435Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-16",
-  "generated": "2026-12-16T20:21:13Z",
+  "as_of": "2026-12-17",
+  "generated": "2026-12-17T17:15:23Z",
   "count": 167,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
@@ -578,10 +578,10 @@
       "slug": "winter-fantasy",
       "url": "https://basecon.io/cons/winter-fantasy",
       "name": "Winter Fantasy",
-      "edition": "50",
-      "title": "Winter Fantasy 50",
-      "starts": "2027-02-04",
-      "ends": "2027-02-08",
+      "edition": "51",
+      "title": "Winter Fantasy 51",
+      "starts": "2027-02-03",
+      "ends": "2027-02-07",
       "status": "verified",
       "city": "Fort Wayne",
       "country": "US",
@@ -1107,7 +1107,7 @@
       ],
       "official_site": "https://lakegeorgegamesexpo.com/",
       "source": "Official site",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-16"
     },
     {
       "slug": "orakcon",
