@@ -1,10 +1,10 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-17T17:15:22.435Z",
+  "source_generated": "2026-12-18T16:51:00.050Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-17",
-  "generated": "2026-12-17T17:15:23Z",
+  "as_of": "2026-12-18",
+  "generated": "2026-12-18T16:51:01Z",
   "count": 167,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
@@ -35,7 +35,7 @@
       "tickets_url": "https://www.indecisionist.com/ttrpg-pickup-con-game-runner-sign-up",
       "schedule_url": "https://www.indecisionist.com/ttrpg-pickup-con-schedule",
       "source": "Con's own site",
-      "last_checked": "2026-12-16"
+      "last_checked": "2026-12-17"
     },
     {
       "slug": "norikon",
@@ -60,7 +60,7 @@
       "official_site": "https://norikon.org/",
       "tickets_url": "https://norikon.org/registration",
       "source": "Official site",
-      "last_checked": "2026-12-16"
+      "last_checked": "2026-12-17"
     },
     {
       "slug": "ichibancon",
