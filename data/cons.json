@@ -1,10 +1,10 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-19T15:57:13.961Z",
+  "source_generated": "2026-12-20T16:14:02.044Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-19",
-  "generated": "2026-12-19T15:57:14Z",
+  "as_of": "2026-12-20",
+  "generated": "2026-12-20T16:14:02Z",
   "count": 167,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
@@ -35,7 +35,7 @@
       "tickets_url": "https://www.indecisionist.com/ttrpg-pickup-con-game-runner-sign-up",
       "schedule_url": "https://www.indecisionist.com/ttrpg-pickup-con-schedule",
       "source": "Con's own site",
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "norikon",
@@ -60,7 +60,7 @@
       "official_site": "https://norikon.org/",
       "tickets_url": "https://norikon.org/registration",
       "source": "Official site",
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "ichibancon",
@@ -1502,7 +1502,7 @@
       "hotel_url": "https://www.druryhotels.com/bookandstay/newreservation/?groupno=10180768",
       "run_a_game_url": "https://docs.google.com/forms/d/e/1FAIpQLSc15a7XAaFgXvK4JZse8L_1XOPG7dI8jqx-D2hpJJRX531C3A/viewform?usp=header",
       "source": "Official site",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "midsouthcon",
@@ -1531,8 +1531,10 @@
       ],
       "official_site": "https://www.midsouthcon.org/",
       "tickets_url": "https://www.midsouthcon.org/registration/",
+      "schedule_url": "https://www.midsouthcon.org/programming/",
+      "hotel_url": "https://www.midsouthcon.org/hotel/",
       "source": "Official site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "nighthawks-game-con",
@@ -1563,7 +1565,7 @@
       ],
       "official_site": "https://ung.edu/student-engagement-leadership/nighthawks-gaming-convention.php",
       "source": "Official site",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "oklahoma-gaming-con",
@@ -1588,7 +1590,7 @@
       ],
       "official_site": "https://www.oklahomagamingcon.com/",
       "source": "Oklahoma Gaming Con official site",
-      "last_checked": "2026-12-12"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "simcon",
@@ -1611,7 +1613,7 @@
       ],
       "official_site": "https://sa.rochester.edu/simcon/",
       "source": "SIMCON official site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "terminal-city-tabletop-convention",
@@ -1635,7 +1637,7 @@
       "schedule_url": "https://terminalcitycon.ca/schedule/",
       "hotel_url": "https://terminalcitycon.ca/hotel-discount/",
       "source": "Con's own site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "toronto-comicon",
@@ -1664,8 +1666,10 @@
       ],
       "official_site": "https://fanexpohq.com/comicontoronto/",
       "tickets_url": "https://fanexpohq.com/comicontoronto/buy-tickets/",
+      "schedule_url": "https://fanexpohq.com/comicontoronto/our-schedule/",
+      "hotel_url": "https://fanexpohq.com/comicontoronto/travel-hotels/",
       "source": "Official site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "buckeye-game-fest",
@@ -2156,8 +2160,9 @@
         "rpg"
       ],
       "official_site": "https://causeacon.com/",
+      "tickets_url": "https://events.ticketleap.com/tickets/causeacon-1/causeacon-2027",
       "source": "Official site",
-      "last_checked": "2026-12-12"
+      "last_checked": "2026-12-19"
     },
     {
       "slug": "davecon",
