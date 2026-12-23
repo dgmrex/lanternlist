@@ -1,11 +1,11 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-22T18:02:21.719Z",
+  "source_generated": "2026-12-23T17:58:18.892Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-22",
-  "generated": "2026-12-22T18:02:22Z",
-  "count": 179,
+  "as_of": "2026-12-23",
+  "generated": "2026-12-23T17:58:19Z",
+  "count": 182,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
     "listed": "Dates come from a public listing; not yet confirmed with the con.",
@@ -180,7 +180,7 @@
       "tickets_url": "https://www.shadowcon.info/shop",
       "schedule_url": "https://www.shadowcon.info/new-scedule",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "winter-wggcon",
@@ -201,7 +201,7 @@
       ],
       "official_site": "https://www.westchestergaming.org/wggcon/",
       "source": "WGGCon official page",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "philadelphia-area-gaming-expo",
@@ -256,7 +256,7 @@
       "official_site": "https://www.theadamcon.com/",
       "tickets_url": "https://register.cardboardconnect.com/adamcon/2027/main-registration-page",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "hexacon",
@@ -286,7 +286,7 @@
       "schedule_url": "https://www.hexacondenver.org/programming/",
       "hotel_url": "https://www.hexacondenver.org/registration/hotel/",
       "source": "HexaCon official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "marscon",
@@ -323,7 +323,7 @@
       "hotel_url": "https://www.marscon.net/wp/hotel-info/",
       "run_a_game_url": "https://www.marscon.net/wp/gaming/game-master-sign-up-form/",
       "source": "MarsCon official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "scarab-gaming-convention",
@@ -486,7 +486,7 @@
       "schedule_url": "https://reg.game-itoba.ca/everything.php",
       "run_a_game_url": "https://game-itoba.ca/gm-information/",
       "source": "Con's own site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "rivercitycon",
@@ -566,7 +566,34 @@
       "schedule_url": "https://www.winterwar.org/events",
       "run_a_game_url": "https://www.winterwar.org/event",
       "source": "Winter War official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
+    },
+    {
+      "slug": "rails-and-rolls",
+      "url": "https://basecon.io/cons/rails-and-rolls",
+      "name": "Rails & Rolls",
+      "edition": "2027",
+      "title": "Rails & Rolls 2027",
+      "starts": "2027-01-30",
+      "ends": "2027-01-31",
+      "status": "verified",
+      "city": "Sanford",
+      "country": "US",
+      "state": "FL",
+      "region": "South",
+      "games": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "games_included": [
+        "board",
+        "rpg",
+        "minis"
+      ],
+      "official_site": "https://gamingcaravan.com/rails-rolls-2027/",
+      "source": "Official site",
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "winter-fantasy",
@@ -592,7 +619,7 @@
       "schedule_url": "https://www.baldmangames.com/events-wf/",
       "hotel_url": "https://www.baldmangames.com/hotel-block/",
       "source": "Baldman Games Attend page",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "2d-con-unplugged",
@@ -678,7 +705,7 @@
       "official_site": "https://www.captaincon.com/",
       "hotel_url": "https://www.ihg.com/redirect?path=asearch&brandCode=CP&localeCode=en%C2%AEionCode=1&hotelCode=WRWRI&checkInDate=04&checkInMonthYear=012027&checkOutDate=07&checkOutMonthYear=012027&rateCode=6CBARC&_PMID=99801505&GPC=CON&cn=no&adjustMonth=false&showApp=true&monthIndex=00",
       "source": "Steve Jackson Games con calendar",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "orccon-strategicon",
@@ -713,7 +740,7 @@
       "hotel_url": "https://www.strategicon.net/?hotel",
       "run_a_game_url": "https://www.strategicon.net/?events_needing_gm",
       "source": "Strategicon official site",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "running-gagg",
@@ -763,7 +790,7 @@
       ],
       "official_site": "https://sites.google.com/site/flintgameconvention",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "popicon",
@@ -792,8 +819,11 @@
       ],
       "official_site": "https://www.popiconsb.com/",
       "tickets_url": "https://www.popiconsb.com/badges",
+      "schedule_url": "https://www.popiconsb.com/schedule",
+      "hotel_url": "https://www.popiconsb.com/venue",
+      "run_a_game_url": "https://www.popiconsb.com/host",
       "source": "Official site",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "con-of-the-north",
@@ -855,7 +885,7 @@
       "hotel_url": "https://www.dundracon.com/Hotel.php",
       "run_a_game_url": "https://www.dundracon.com/Submit.php",
       "source": "UpcomingCons gaming list",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "polar-vortex-game-convention",
@@ -906,8 +936,10 @@
         "card"
       ],
       "official_site": "http://www.gamersofwinter.net/",
+      "schedule_url": "http://www.gamersofwinter.net/events.html",
+      "run_a_game_url": "http://www.gamersofwinter.net/GMinfo.html",
       "source": "Official site",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "genghis-con",
@@ -988,7 +1020,7 @@
       "hotel_url": "https://www.totalcon.com/attend.php",
       "run_a_game_url": "https://www.totalcon.com/be-a-gm.php",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "fire-and-ice-convention",
@@ -1020,7 +1052,7 @@
       "hotel_url": "https://fire-and-ice.org/about/hotels/",
       "run_a_game_url": "https://fire-and-ice.org/events-2022/do-you-want-to-be-a-game-master/",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "mythic-con-west",
@@ -1157,7 +1189,7 @@
       "tickets_url": "https://www.cincycon.org/onsite-badge-info",
       "hotel_url": "https://www.cincycon.org/lodging",
       "source": "CincyCon official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "gamicon",
@@ -1184,8 +1216,9 @@
       ],
       "official_site": "https://mindbridge.org/event/gamicon-krypton/",
       "tickets_url": "https://mindbridge.org/by-laws/membership/",
+      "schedule_url": "https://mindbridge.org/events/category/conventions/gamicon/",
       "source": "Wikipedia, List of gaming conventions",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "lake-george-games-expo",
@@ -1215,6 +1248,7 @@
         "cosplay"
       ],
       "official_site": "https://lakegeorgegamesexpo.com/",
+      "tickets_url": "https://www.eventbrite.com/e/lake-george-games-expo-winter-2027-tickets-1998431240637",
       "source": "Official site",
       "last_checked": "2026-12-22"
     },
@@ -1240,6 +1274,7 @@
         "minis"
       ],
       "official_site": "https://orakshrine.org/index.php/events/orak-con",
+      "schedule_url": "https://orakshrine.org/index.php/events/upcoming-events",
       "source": "Official site",
       "last_checked": "2026-12-22"
     },
@@ -1306,7 +1341,7 @@
       "schedule_url": "https://www.marshall.edu/site-search/?q=schedule+of+courses",
       "hotel_url": "https://www.marshall.edu/site-search/?q=housing",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "princecon",
@@ -1387,7 +1422,7 @@
       "official_site": "https://constellationne.net/constellation2027",
       "schedule_url": "https://constellationne.net/constellation2027/programming",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-22"
     },
     {
       "slug": "dice-diversions",
@@ -1443,7 +1478,7 @@
       "tickets_url": "https://www.breakoutcon.com/shop",
       "hotel_url": "https://www.breakoutcon.com/hotel-and-travel",
       "source": "Con's own site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "galaxycon-richmond",
@@ -1830,7 +1865,7 @@
       "official_site": "https://www.litabletop.com/",
       "hotel_url": "https://app.marriott.com/resview2?id=1792523088578&key=GRP&app=resvlink",
       "source": "Long Island Tabletop Gaming Expo official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "adepticon",
@@ -1968,7 +2003,7 @@
       "hotel_url": "https://www.mankatocon.com/hotels-travel",
       "run_a_game_url": "https://www.mankatocon.com/mankato-con-gm-policies",
       "source": "Twin Cities Geek 2026 Minnesota guide",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "mayhem-gaming-convention",
@@ -2021,7 +2056,7 @@
       "official_site": "https://www.goodtabletopgaming.com/gtgcon",
       "schedule_url": "https://www.goodtabletopgaming.com/gtgevents",
       "source": "Official site",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "icon-2027",
@@ -2387,6 +2422,31 @@
       "schedule_url": "https://lexicongaming.com/index.php?page=events",
       "source": "Lexicon official site",
       "last_checked": "2026-12-22"
+    },
+    {
+      "slug": "3d-roleplay-convention",
+      "url": "https://basecon.io/cons/3d-roleplay-convention",
+      "name": "3D Roleplay Convention",
+      "edition": "VII",
+      "title": "3D Roleplay Convention VII",
+      "starts": "2027-05-01",
+      "ends": "2027-05-02",
+      "status": "verified",
+      "city": "Portland",
+      "country": "US",
+      "state": "OR",
+      "region": "West",
+      "games": [
+        "minis",
+        "rpg"
+      ],
+      "games_included": [
+        "minis",
+        "rpg"
+      ],
+      "official_site": "https://3drcon.cargo.site/",
+      "source": "Official site",
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "fallscon",
@@ -3304,7 +3364,7 @@
       "schedule_url": "https://www.gencon.com/events",
       "hotel_url": "https://www.gencon.com/gen-con-indy/housing_travel",
       "source": "Gen Con future dates",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "hijinx-con",
@@ -3455,7 +3515,7 @@
       "schedule_url": "https://www.dragoncon.org/things-to-do/programming/",
       "hotel_url": "https://www.dragoncon.org/hotels/",
       "source": "Dragon Con official site",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "gateway-strategicon",
@@ -3859,6 +3919,32 @@
       "last_checked": "2026-12-21"
     },
     {
+      "slug": "tsubasacon",
+      "url": "https://basecon.io/cons/tsubasacon",
+      "name": "Tsubasacon",
+      "edition": "2027",
+      "title": "Tsubasacon 2027",
+      "starts": "2027-10-08",
+      "ends": "2027-10-10",
+      "status": "verified",
+      "city": "Huntington",
+      "country": "US",
+      "state": "WV",
+      "region": "South",
+      "games_included": [
+        "cosplay",
+        "rpg",
+        "minis",
+        "card"
+      ],
+      "official_site": "http://www.tsubasacon.org/",
+      "tickets_url": "http://www.tsubasacon.org/badges",
+      "schedule_url": "http://www.tsubasacon.org/schedule",
+      "hotel_url": "http://www.tsubasacon.org/hotels",
+      "source": "Tsubasacon official site",
+      "last_checked": "2026-12-22"
+    },
+    {
       "slug": "gamehole-con",
       "url": "https://basecon.io/cons/gamehole-con",
       "name": "Gamehole Con",
@@ -3998,7 +4084,7 @@
       "schedule_url": "https://eggcon.fun/events_schedule.html",
       "hotel_url": "https://eggcon.fun/lodging.html",
       "source": "Con's own site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "hal-con",
