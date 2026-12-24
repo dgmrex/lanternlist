@@ -1,10 +1,10 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-23T17:58:18.892Z",
+  "source_generated": "2026-12-24T17:50:17.320Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-23",
-  "generated": "2026-12-23T17:58:19Z",
+  "as_of": "2026-12-24",
+  "generated": "2026-12-24T17:50:17Z",
   "count": 182,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
@@ -1537,7 +1537,7 @@
       ],
       "official_site": "https://sites.google.com/osfci.org/gamestorm/home",
       "source": "Wikipedia, List of gaming conventions",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "gary-con",
@@ -1588,7 +1588,7 @@
       ],
       "official_site": "https://www.tokencon.net/",
       "source": "TokenCon official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "unpub-festival",
@@ -1703,7 +1703,7 @@
       ],
       "official_site": "https://ung.edu/student-engagement-leadership/nighthawks-gaming-convention.php",
       "source": "Official site",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "oklahoma-gaming-con",
@@ -1972,7 +1972,7 @@
       "official_site": "https://herefor.games/con/conline/",
       "run_a_game_url": "https://herefor.games/con/volunteers-and-rpg-gms/",
       "source": "Con's own site",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "mankato-con",
@@ -2219,7 +2219,7 @@
       ],
       "official_site": "https://farmageddon137.com/",
       "source": "Official site",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-24"
     },
     {
       "slug": "rising-phoenix-gamecon",
@@ -2242,7 +2242,7 @@
       "hotel_url": "https://risingphoenixgamecon.com/hotel-info/",
       "run_a_game_url": "https://risingphoenixgamecon.com/gm-levels/",
       "source": "Rising Phoenix GameCon official site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "the-wardome",
@@ -2321,7 +2321,7 @@
       ],
       "official_site": "https://megaxp.com.mx/",
       "source": "Con's own site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "causeacon",
@@ -2859,7 +2859,7 @@
       ],
       "official_site": "https://cnyrpgcon.com/",
       "source": "CNY RPG Con official site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "omg-con",
@@ -3098,7 +3098,7 @@
       "schedule_url": "https://adventure-con.com/tournaments",
       "hotel_url": "https://adventure-con.com/hotels",
       "source": "AdventureCon official site",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "kingcon",
@@ -3122,7 +3122,7 @@
       "tickets_url": "https://kingcon.ktabs.ca/cost/",
       "schedule_url": "https://kingcon.ktabs.ca/events/",
       "source": "Meeple Mountain convention guide",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "shore-leave",
@@ -3584,7 +3584,7 @@
       "hotel_url": "https://www.grand-con.com/grandconhotelstay",
       "run_a_game_url": "https://www.grand-con.com/gamemasters",
       "source": "DeVos Place event page",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "saltcon-end-of-summer",
@@ -3629,7 +3629,7 @@
       ],
       "official_site": "https://www.westchestergaming.org/wggcon/",
       "source": "WGGCon official page",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "arkham-con",
@@ -3709,7 +3709,7 @@
       "official_site": "https://skalcon.org/",
       "schedule_url": "https://skalcon.org/schedule/",
       "source": "Twin Cities Geek 2026 Minnesota guide",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "gtg-con",
@@ -3975,7 +3975,7 @@
       "hotel_url": "https://gameholecon.com/hotel",
       "run_a_game_url": "https://gameholecon.com/event",
       "source": "Gamehole Con official site",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "cochrane-rpg-convention",
@@ -4059,7 +4059,7 @@
       "schedule_url": "https://www.tsunamicon.org/schedule/",
       "run_a_game_url": "https://www.tsunamicon.org/gamemastering/",
       "source": "Con's own site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "egg-con",
@@ -4161,7 +4161,7 @@
       "schedule_url": "https://acadecon.com/events/",
       "hotel_url": "https://acadecon.com/event-info",
       "source": "Official site",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "ludicon",
@@ -4186,7 +4186,7 @@
       ],
       "official_site": "https://www.ludicon.ca/",
       "source": "Meeple Mountain convention guide",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "pax-unplugged",
@@ -4341,7 +4341,7 @@
       ],
       "official_site": "http://www.adirondacon.com/",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "arnecon",
@@ -4432,7 +4432,7 @@
       "official_site": "https://www.chaosium.com/blogimpromptu-con-is-back-november-13th15th-on-chaosium-discord/",
       "tickets_url": "https://www.chaosium.com/login.php?action=create_account",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "charcon",
@@ -4506,7 +4506,7 @@
       "official_site": "https://www.titmousefoundation.org/dirty20",
       "schedule_url": "https://www.titmousefoundation.org/schedule",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "dragonflight",
@@ -4581,7 +4581,7 @@
       "hotel_url": "https://www.euroquestcon.com/?page_id=65",
       "run_a_game_url": "https://www.euroquestcon.com/index.php/volunteer/gm-info/",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "fallcon",
@@ -4631,7 +4631,7 @@
       "official_site": "https://tgplibrary.org/foco-boco/",
       "tickets_url": "https://www.zeffy.com/en-US/ticketing/foco-boco-game-convention",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "game-con-junction",
@@ -4656,7 +4656,7 @@
       "schedule_url": "https://aftergame.app/events/2455a998-bf33-4e6f-8b51-72ca1fb6ab5a/schedule",
       "hotel_url": "https://app.marriott.com/reslink?id=1768408077017&key=GRP&app=resvlink",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "grinb-fest",
@@ -4786,7 +4786,7 @@
       ],
       "official_site": "https://gamesforallevents.com/",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "ntrpg-con",
@@ -4855,8 +4855,9 @@
         "cosplay"
       ],
       "official_site": "https://www.pathofthenecromancer.com/necrocon/",
+      "tickets_url": "https://www.pathofthenecromancer.com/https:/www.pathofthenecromancer.com/official-store/necrocon-2026-ticket-early-bird/",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "next-turn",
@@ -4881,7 +4882,7 @@
       "official_site": "https://www.nextturn.org/",
       "hotel_url": "https://www.nextturn.org/hotels",
       "source": "Con's own site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "onyx-path-virtual-game-convention",
@@ -5045,7 +5046,7 @@
       "hotel_url": "https://www.ucon-gaming.org/venue/",
       "run_a_game_url": "https://www.ucon-gaming.org/participate/gamemasters/",
       "source": "U-Con official site",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     },
     {
       "slug": "venger-con",
