@@ -1,11 +1,11 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-27T17:26:48.762Z",
+  "source_generated": "2026-12-28T21:35:24.381Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-27",
-  "generated": "2026-12-27T17:26:49Z",
-  "count": 187,
+  "as_of": "2026-12-28",
+  "generated": "2026-12-28T21:35:25Z",
+  "count": 188,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
     "listed": "Dates come from a public listing; not yet confirmed with the con.",
@@ -615,9 +615,9 @@
         "minis"
       ],
       "official_site": "https://gamingcaravan.com/rails-rolls-2027/",
-      "tickets_url": "https://gamingcaravan.com/new-achievement-ticket-drop/",
+      "tickets_url": "https://gamingcaravan.com/product/rails-rolls-2027-tickets/",
       "source": "Official site",
-      "last_checked": "2026-12-25"
+      "last_checked": "2026-12-28"
     },
     {
       "slug": "winter-fantasy",
@@ -1151,6 +1151,7 @@
       ],
       "official_site": "https://www.strdexcon.ca/",
       "tickets_url": "https://www.strdexcon.ca/tickets/",
+      "run_a_game_url": "https://docs.google.com/forms/d/e/1FAIpQLSdDsWUq-V8YP_aYr_R4SPseeAoztgz7qoB31npWn5ZIEbzwTQ/viewform?usp=dialog",
       "source": "StrDexCon official site",
       "last_checked": "2026-12-26"
     },
@@ -1298,6 +1299,7 @@
         "minis"
       ],
       "official_site": "https://orakshrine.org/index.php/events/orak-con",
+      "tickets_url": "https://orakshrine.org/index.php/events/book-an-event/orakcon-2027/individual-registration",
       "schedule_url": "https://orakshrine.org/index.php/events/upcoming-events",
       "source": "Official site",
       "last_checked": "2026-12-26"
@@ -1444,6 +1446,7 @@
         "video"
       ],
       "official_site": "https://constellationne.net/constellation2027",
+      "tickets_url": "https://form.jotform.com/260467207652155",
       "schedule_url": "https://constellationne.net/constellation2027/programming",
       "source": "Official site",
       "last_checked": "2026-12-26"
@@ -2225,8 +2228,8 @@
       "last_checked": "2026-12-20"
     },
     {
-      "slug": "mepacon",
-      "url": "https://basecon.io/cons/mepacon",
+      "slug": "mepacon-2027",
+      "url": "https://basecon.io/cons/mepacon-2027",
       "name": "Mepacon",
       "edition": "52",
       "title": "Mepacon 52",
@@ -3474,6 +3477,37 @@
       "last_checked": "2026-12-22"
     },
     {
+      "slug": "tfest",
+      "url": "https://basecon.io/cons/tfest",
+      "name": "TFest",
+      "edition": "2027",
+      "title": "TFest 2027",
+      "starts": "2027-08-13",
+      "ends": "2027-08-15",
+      "status": "verified",
+      "city": "Pflugerville",
+      "country": "US",
+      "state": "TX",
+      "region": "South",
+      "games": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card",
+        "minis"
+      ],
+      "official_site": "https://www.tfesttexas.com/",
+      "hotel_url": "https://www.marriott.com/en-us/hotels/auspf-courtyard-austin-pflugerville-and-pflugerville-conference-center/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "run_a_game_url": "https://www.tfesttexas.com/host-a-game",
+      "source": "Official site",
+      "last_checked": "2026-12-28"
+    },
+    {
       "slug": "galaxycon-san-jose",
       "url": "https://basecon.io/cons/galaxycon-san-jose",
       "name": "GalaxyCon San Jose",
@@ -4319,6 +4353,33 @@
       "last_checked": "2026-12-26"
     },
     {
+      "slug": "mepacon",
+      "url": "https://basecon.io/cons/mepacon",
+      "name": "Mepacon",
+      "edition": "53",
+      "title": "Mepacon 53",
+      "starts": "2027-11-12",
+      "ends": "2027-11-14",
+      "status": "verified",
+      "city": "Breinigsville",
+      "country": "US",
+      "state": "PA",
+      "region": "Northeast",
+      "games": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "games_included": [
+        "rpg",
+        "board",
+        "card"
+      ],
+      "official_site": "https://www.mepacon.com/",
+      "source": "Official site",
+      "last_checked": "2026-12-25"
+    },
+    {
       "slug": "pax-unplugged",
       "url": "https://basecon.io/cons/pax-unplugged",
       "name": "PAX Unplugged",
@@ -5085,36 +5146,6 @@
       "official_site": "https://con.roll20.net/",
       "source": "Roll20's blog",
       "last_checked": "2026-11-03"
-    },
-    {
-      "slug": "tfest",
-      "url": "https://basecon.io/cons/tfest",
-      "name": "TFest",
-      "edition": "2027",
-      "title": "TFest 2027",
-      "status": "expected",
-      "expected": "August 2027",
-      "city": "Pflugerville",
-      "country": "US",
-      "state": "TX",
-      "region": "South",
-      "games": [
-        "rpg",
-        "board",
-        "card",
-        "minis"
-      ],
-      "games_included": [
-        "rpg",
-        "board",
-        "card",
-        "minis"
-      ],
-      "official_site": "https://www.tfesttexas.com/",
-      "hotel_url": "https://www.marriott.com/en-us/hotels/auspf-courtyard-austin-pflugerville-and-pflugerville-conference-center/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
-      "run_a_game_url": "https://www.tfesttexas.com/host-a-game",
-      "source": "Con's own site",
-      "last_checked": "2026-12-15"
     },
     {
       "slug": "the-summoning",
