@@ -1,11 +1,11 @@
 {
   "attribution": "Free to use with a credit and a link to https://basecon.io. Please fetch a few times a day at most.",
   "source": "https://basecon.io/api/cons.json",
-  "source_generated": "2026-12-29T18:56:33.239Z",
+  "source_generated": "2026-12-31T18:53:34.131Z",
   "filtered": "Upcoming conventions whose Basecon listing includes role-playing games (rpg). Past conventions are omitted. Deadline dates are not in this file.",
-  "as_of": "2026-12-29",
-  "generated": "2026-12-29T18:56:34Z",
-  "count": 188,
+  "as_of": "2026-12-31",
+  "generated": "2026-12-31T18:53:34Z",
+  "count": 189,
   "statuses": {
     "verified": "Dates checked against the con's official site.",
     "listed": "Dates come from a public listing; not yet confirmed with the con.",
@@ -4092,6 +4092,30 @@
       "run_a_game_url": "https://gameholecon.com/event",
       "source": "Gamehole Con official site",
       "last_checked": "2026-12-26"
+    },
+    {
+      "slug": "confabulous",
+      "url": "https://basecon.io/cons/confabulous",
+      "name": "ConFABulous",
+      "edition": "2027",
+      "title": "ConFABulous 2027",
+      "starts": "2027-10-15",
+      "ends": "2027-10-17",
+      "status": "verified",
+      "city": "Bloomington",
+      "country": "US",
+      "state": "MN",
+      "region": "Midwest",
+      "games_included": [
+        "board",
+        "rpg",
+        "video",
+        "scifi"
+      ],
+      "official_site": "https://confabulous.org/",
+      "hotel_url": "https://confabulous.org/hotel/",
+      "source": "Official site",
+      "last_checked": "2026-12-31"
     },
     {
       "slug": "cochrane-rpg-convention",
